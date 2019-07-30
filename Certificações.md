@@ -10,4 +10,5 @@ Preparação - [Microsoft Windows 10 - MTA Windows OS Fundamentals 98-349 ](http
 
 **MCP** <br>
 
- Prova 70-698 Instalação e configuração do Windows 10 - [Fonte](https://www.microsoft.com/pt-br/learning/windows-10-exams.aspx#exam-698-section) - **Dentinuado**
+ Prova 70-698 Instalação e configuração do Windows 10 - [Fonte](https://www.microsoft.com/pt-br/learning/windows-10-exams.aspx#exam-698-section) - [*Descontinuado**](https://www.microsoft.com/pt-br/learning/exam-70-698.aspx
+)
