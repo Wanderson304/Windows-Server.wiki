@@ -1,5 +1,13 @@
 **Treinamentos**
 
+**Windows 10** <br>
+
+1 - [Instalando e Configurando o Windows 10](https://www.udemy.com/instalando-econfigurando-o-windows-10/)<br>   
+
+2 - [Microsoft MTA Windows OS Fundamentals 98-349](https://www.udemy.com/microsoft-windows-10-mta-windows-os-fundamentals-98-349/)<br>
+
+**Windows Server** <br>
+
 1 - [Windows Server 2012 - Aprenda do Zero](https://www.udemy.com/mcsa-windows-server-2012-aprenda-do-zero-11-cursos/)<br>
 
 2 - [Service Manager - Minicurso](https://www.udemy.com/service-manager-minicurso/)
