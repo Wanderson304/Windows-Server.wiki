@@ -20,6 +20,6 @@
 
         Prova 70-411 Administração do Windows Server 2012
 
-0 - [System Center Service Manager - Minicurso](https://www.udemy.com/service-manager-minicurso/)<br>
+1 - [System Center Service Manager - Minicurso](https://www.udemy.com/service-manager-minicurso/)<br>
 
-0 - [Administering System Center Configuration Manager](https://www.udemy.com/system-center-configuration-manager-2012-sccm-70-243/)<br>
+2 - [Administering System Center Configuration Manager](https://www.udemy.com/system-center-configuration-manager-2012-sccm-70-243/)<br>
