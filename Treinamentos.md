@@ -12,6 +12,12 @@
     
          Prova 98-365 Windows Server Administration Fundamental (MTA)
 
-2 - [System Center Service Manager - Minicurso](https://www.udemy.com/service-manager-minicurso/)
+2 - [Gerenciando o Windows Server 2012 R2](https://www.udemy.com/gerenciando-o-windows-server-2012-r2/)<br>
 
-3 - [Administering System Center Configuration Manager](https://www.udemy.com/system-center-configuration-manager-2012-sccm-70-243/)<br>
+3 - [Infraestrutura de TI Com Windows Server 2012 R2](https://www.udemy.com/infraestrutura-de-ti-com-windows-server-2012-r2/)<br>
+
+4 - [Do Básico ao Avançado - O Curso Completo de Active Directory](https://www.udemy.com/gerenciamento-avancado-e-recuperacao-do-active-directory/)<br>
+
+0 - [System Center Service Manager - Minicurso](https://www.udemy.com/service-manager-minicurso/)<br>
+
+0 - [Administering System Center Configuration Manager](https://www.udemy.com/system-center-configuration-manager-2012-sccm-70-243/)<br>
