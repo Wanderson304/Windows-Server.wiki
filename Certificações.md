@@ -10,4 +10,5 @@ Prova 70-410 Instalação e configuração do Windows Server 2012 - [Fonte](http
 
 Prova 70-411 Administração do Windows Server 2012 - [Fonte](https://www.microsoft.com/pt-br/learning/mcsa-windows-server-certification.aspx) - (**Tirar**)
 
+    Aplicar o conhecimento de Windows Server para Administrar banco de Dados.
  
