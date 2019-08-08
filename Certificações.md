@@ -1,5 +1,16 @@
 **Certificações**
 
+**Windows 10**
+
+Fundamentos do sistema operacional Windows <br>
+
+      Prova Exame 98-349
+
+Microsoft 365 Certificado: Modern Desktop Administrator Associate
+
+      Prova Exame MD-100 Windows 10 (MCP)
+      Prova Exame MD-101: Gerenciamento de Computadores Modernos (MCP)
+
 **MTA Windows Server** <br>
 
 Prova 98-365 Windows Server Administration Fundamentals - [Fonte](https://www.microsoft.com/pt-br/learning/mta-summary-certification.aspx) - (**Tirar**)<br>
