@@ -6,6 +6,10 @@
 
 2 - [Microsoft MTA Windows OS Fundamentals 98-349](https://www.udemy.com/microsoft-windows-10-mta-windows-os-fundamentals-98-349/)<br>
 
+3 - [Windows 10 – Modern Desktop Administrator Associate MD-100](https://www.udemy.com/windows-10-modern-desktop-administrator-associate-md-100/)<br>
+
+4 - [Windows 10 - Modern Desktop Administrator Associate MD-101](https://www.udemy.com/windows-10-modern-desktops-administrator-associate-md-101/)
+
 **Windows Server** <br>
 
 1 - [Windows Server 2012 - Aprenda do Zero](https://www.udemy.com/mcsa-windows-server-2012-aprenda-do-zero-11-cursos/)<br>
