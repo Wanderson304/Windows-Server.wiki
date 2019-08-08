@@ -24,6 +24,12 @@
 
         Prova 70-411 Administração do Windows Server 2012
 
+5 - [MCSA Windows Server 2016 – Exame 70 741 ](https://www.udemy.com/mcsa-windows-server-2016-exame-70-741/)<br>
+
+6 - [MCSA Windows Server 2016 – Exame 70 742 ](https://www.udemy.com/mcsa-windows-server-2016-exame-70-742/)<br>
+
+
+
 **System Center**<br>
 
 1 - [System Center Service Manager - Minicurso](https://www.udemy.com/service-manager-minicurso/)<br>
