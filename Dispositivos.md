@@ -1,1 +1,1 @@
-.
+**Configuração e Solução de Problemas**
