@@ -13,6 +13,8 @@
 4 - [Do Básico ao Avançado - O Curso Completo de Active Directory](https://www.udemy.com/gerenciamento-avancado-e-recuperacao-do-active-directory/)<br>
 
         Prova 70-411 Administração do Windows Server 2012 (MCP)
+        OU
+        Prova 70-740 Instalação, armazenamento e computação com o Windows Server 2016
 
 **Windows Server 2016** <br>
 
