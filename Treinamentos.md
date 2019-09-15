@@ -20,8 +20,4 @@
 
 6 - [MCSA Windows Server 2016 – Exame 70 742 ](https://www.udemy.com/mcsa-windows-server-2016-exame-70-742/)<br>
 
-**System Center**<br>
 
-1 - [System Center Service Manager - Minicurso](https://www.udemy.com/service-manager-minicurso/)<br>
-
-2 - [Administering System Center Configuration Manager](https://www.udemy.com/system-center-configuration-manager-2012-sccm-70-243/)<br>
