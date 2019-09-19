@@ -1,1 +1,1 @@
-**Gestão de cotas **
+**Gestão de cotas**
