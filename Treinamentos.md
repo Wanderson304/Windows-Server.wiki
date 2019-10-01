@@ -24,7 +24,5 @@
 
 **System center**
 
-- Verificar cursos de System Center.
-
 7 - [Service Manager - Minicurso](https://www.udemy.com/course/service-manager-minicurso/) <br>
 8 - [System Center Configuration Manager SCCM 2016 Current Branch ](https://www.udemy.com/course/system-center-configuration-manager-2012-sccm-70-243/) <br>
