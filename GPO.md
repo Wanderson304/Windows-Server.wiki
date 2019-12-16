@@ -5,7 +5,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 
 **Comandos do dia a dia**
 
-- Exibir politicas associada da máquina ou usuário local. <br>
--- gpresult -r  <br>
+- Exibir politicas associada da máquina ou usuário local. [Saiba mais](https://activedirectorypro.com/gpresult-tool/) <br>
+-- gpresult -r   <br>
 
 
