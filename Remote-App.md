@@ -1,6 +1,8 @@
 
 **Remote App**
 
+[Documentação Área de Trabalho Virtual ](https://docs.microsoft.com/pt-br/azure/virtual-desktop/overview) <br>
+
 **Artigos**
 
 [Como configurar o aplicativo Microsoft Remote Desktop](https://www.tecmundo.com.br/acesso-remoto/45887-como-configurar-o-aplicativo-microsoft-remote-desktop.htm) <br>
