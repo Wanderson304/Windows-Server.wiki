@@ -5,7 +5,10 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 
 **Comandos do dia a dia**
 
-- Exibir politicas associada da máquina ou usuário local. [Saiba mais](https://activedirectorypro.com/gpresult-tool/) <br>
+- Forçar a aplicação da GPO. [Saiba mais](https://suporte.unisc.br/index.php/dicas/1457-forcar-politica-gpupdate)<br>
+-- gpupdate /force   <br>
+
+- Exibir políticas associada da máquina ou usuário local. [Saiba mais](https://activedirectorypro.com/gpresult-tool/) <br>
 -- gpresult -r   <br>
 
 
