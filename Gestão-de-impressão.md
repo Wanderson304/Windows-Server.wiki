@@ -1,3 +1,0 @@
-**Gestão de impressão**
-
-[Windows Server 2012 - Servidor de Impressão e Fax + 2 cursos](https://www.udemy.com/course/windows-server-2012-e-2016-servidor-de-impressao-e-fax/) <br>
