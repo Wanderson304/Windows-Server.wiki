@@ -6,6 +6,7 @@
 [Gerenciando Backups](https://docs.microsoft.com/pt-br/windows-server-essentials/manage/manage-client-computer-backup-in-windows-server-essentials) <br>
 [Recuperação de floresta do AD-fazendo backup de um servidor completo](https://docs.microsoft.com/pt-br/windows-server/identity/ad-ds/manage/ad-forest-recovery-backing-up-a-full-server) <br>
 [Referência de comando do Windows Server Backup](https://docs.microsoft.com/pt-br/previous-versions/windows/server/cc770340(v=ws.10)?redirectedfrom=MSDN) <br>
+[Executar recuperação inicial do AD](https://docs.microsoft.com/pt-br/windows-server/identity/ad-ds/manage/ad-forest-recovery-perform-initial-recovery) <br>
 
 **Treinamentos**
 
