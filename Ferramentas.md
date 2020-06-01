@@ -1,3 +1,4 @@
 **Ferramentas**
 
 [Windows Admin Center](https://www.wenzcursos.com.br/courses/windows-admin-center) <br>
+[Ferramentas de linha de comando do AD](http://www.linhadecodigo.com.br/artigo/2793/usando-linhas-de-comando-para-gerenciar-objetos-no-active-directory.aspx) <br>
