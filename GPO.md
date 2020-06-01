@@ -3,6 +3,8 @@
 Diretiva de grupo. Diretiva de Grupo, ou Group Policy (GPO), é uma funcionalidade da família de sistemas <br>
 operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambiente de trabalho de contas de usuário e contas de computador.
 
+[Livro tudo sobre GPO](https://juliobattisti.com.br/loja/detalheproduto.asp?CodigoLivro=LIV0001525) <br>
+
 **Comandos do dia a dia**
 
 - Forçar a aplicação da GPO. [Saiba mais](https://suporte.unisc.br/index.php/dicas/1457-forcar-politica-gpupdate)<br>
