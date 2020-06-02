@@ -11,3 +11,4 @@
 [Descobrir IP da impressora na rede](https://www.youtube.com/watch?v=Eg06ODpxG0w) <br>
 [Como Encontrar o endereço de IP de uma IMPRESSORA](https://www.youtube.com/watch?v=hzawiml67XM) <br>
 [Selecionar a porta certa para sua impressora HP no Windows](https://www.youtube.com/watch?v=eUy_m-UD3NQ) <br>
+[COMO INSTALAR E LOCALIZAR UMA IMPRESSORA NA REDE](https://www.youtube.com/watch?v=GXqihpicpXg) <br>
