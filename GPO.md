@@ -13,4 +13,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 - Exibir políticas associada da máquina ou usuário local. [Saiba mais](https://activedirectorypro.com/gpresult-tool/) <br>
 -- gpresult -r   <br>
 
+- Exibir todas as politicas de grupo <br>
+-- gpresult [Saiba mais](https://docs.microsoft.com/pt-br/windows-server/administration/windows-commands/gpresult)<br>
+
 
