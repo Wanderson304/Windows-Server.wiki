@@ -2,3 +2,6 @@
 
 Comando para mapear pasta <br>
 - Net use W: \\ip do servidor\[pasta] <br>
+
+[Mapear Unidade De Rede Com Drive Maps](https://www.youtube.com/watch?v=MMrfRpv-AZI&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=18) <br>
+[Configurando Pasta Base no Windows Server 2008 R2](https://risaltte.wordpress.com/2017/11/21/configurando-pasta-base-no-windows-server-2008-r2/) <br>
