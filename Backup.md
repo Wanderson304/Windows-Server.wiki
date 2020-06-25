@@ -16,3 +16,4 @@
 [Windows Server 2012 - Backup e Restore com o Windows Server Backup](https://www.youtube.com/watch?v=LQiH12y6Cjc) <br>
 [Windows Server Backup](https://www.wenzcursos.com.br/courses/windows-server-backup) <br>
 [Active Directory - Backup e Restauração](https://www.udemy.com/course/active-directory-backup-e-restauracao/) <br>
+[COMO FAZER O BACKUP DO DHCP](https://www.youtube.com/watch?v=sRWkg8IBPUc&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=25) <br>
