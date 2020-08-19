@@ -12,3 +12,4 @@
 [Como Encontrar o endereço de IP de uma IMPRESSORA](https://www.youtube.com/watch?v=hzawiml67XM) <br>
 [Selecionar a porta certa para sua impressora HP no Windows](https://www.youtube.com/watch?v=eUy_m-UD3NQ) <br>
 [COMO INSTALAR E LOCALIZAR UMA IMPRESSORA NA REDE](https://www.youtube.com/watch?v=GXqihpicpXg) <br>
+[Como Configurar um Servidor de Impressão no Windows Server 2012 R2](https://dataunique.com.br/blog/como-configurar-um-servidor-de-impressao-no-windows-server-2012-r2/) <br>
