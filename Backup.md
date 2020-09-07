@@ -17,3 +17,4 @@
 [Windows Server Backup](https://www.wenzcursos.com.br/courses/windows-server-backup) <br>
 [Active Directory - Backup e Restauração](https://www.udemy.com/course/active-directory-backup-e-restauracao/) <br>
 [COMO FAZER O BACKUP DO DHCP](https://www.youtube.com/watch?v=sRWkg8IBPUc&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=25) <br>
+[Backup Restore do Windows Server e Backup Restore do Active Directory](https://juliobattisti.com.br/loja/sdetalhecurso.asp?CodigoLivro=CONL000483&fbclid=IwAR3yCYsLCM1MNikVlETpJWMZVs5rECprympewYWV6dXMg3Tk2Ka3dewDBwg) <br>
