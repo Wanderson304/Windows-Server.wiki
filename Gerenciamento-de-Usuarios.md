@@ -10,7 +10,5 @@
 **Tipos de perfil de usuário**
 
 [Perfil Móvel](https://www.youtube.com/watch?v=ZC0Fte59xxU) <br>
-
 [Perfil Mandatório](https://www.youtube.com/watch?v=iKh1cMbRgPQ) <br>
-
 [Perfil Temporário](https://www.youtube.com/watch?v=1-6uOYqps0A) <br>
