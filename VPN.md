@@ -5,6 +5,6 @@
 2 - [Como criar arquivo **CMAK** para **VPN**](https://www.youtube.com/watch?v=gY9eyefXADo) <br>
 3 - [Como configurar uma conexão VPN no Windows?](https://www.marcoandrade.com.br/como-configurar-uma-conexao-vpn-no-windows/#:~:text=Uma%20VPN%20%E2%80%9CRede%20Virtual%20Privada,dados%20de%20uma%20rede%20privada.&text=Todo%20o%20tr%C3%A1fego%20da%20rede%20%C3%A9%20enviado%20por%20uma%20conex%C3%A3o%20segura.) <br>
 4 - [Configurar VPN para Acesso Remoto no Windows Server 2012](https://www.youtube.com/watch?v=ZoxB-GKEum8) <br>
-5 - [Explorando o Windows 2012 - Configurando uma VPN](https://www.youtube.com/watch?v=E5ibUL_32Z8) <br>
+5 - [Configuração de acesso remoto - VPN](https://www.youtube.com/watch?v=E5ibUL_32Z8) <br>
 5 - [Inst. uma infra. simples para acesso a VPN com segurança do NPS no Windows Server 2012 R2](https://www.youtube.com/watch?v=TgdCIYWHGSw) <br>
 
