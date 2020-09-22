@@ -8,3 +8,4 @@
 
 **Artigos/Documentos**
 
+[Começar a usar o MDT](https://docs.microsoft.com/pt-br/windows/deployment/deploy-windows-mdt/get-started-with-the-microsoft-deployment-toolkit) <br>
