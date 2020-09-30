@@ -8,3 +8,5 @@
 
 [Como fazer o hardening do seu servidor windows](https://www.untanglebrasil.com.br/como-fazer-o-hardening-do-seu-servidor-windows/) <br>
 [Curso - Hardening em ambiente Windows Server](https://www.bernardes.com.br/produto/hardening-em-ambiente-windows-server/) <br>
+[Microsoft Security Hardening – Top 10 políticas de segurança](https://danieldonda.com/2019/09/04/microsoft-security-hardening-top-10-politicas-de-seguranca/) <br>
+[Microsoft Security Hardening – Windows Server 2019](https://danieldonda.com/2019/08/19/microsoft-security-hardening-windows-server-2019/) <br>
