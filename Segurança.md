@@ -7,3 +7,4 @@
 **Hardening**
 
 [Como fazer o hardening do seu servidor windows](https://www.untanglebrasil.com.br/como-fazer-o-hardening-do-seu-servidor-windows/) <br>
+[Curso - Hardening em ambiente Windows Server](https://www.bernardes.com.br/produto/hardening-em-ambiente-windows-server/) <br>
