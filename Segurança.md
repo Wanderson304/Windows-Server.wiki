@@ -3,6 +3,7 @@
 [Microsoft Security Hardening – Windows Server 2019](https://danieldonda.com/2019/08/19/microsoft-security-hardening-windows-server-2019/) <br>
 [Securing Windows Server 2016](https://www.udemy.com/course/securing-windows-server-2016/) <br>
 [Hardening em ambiente Windows Server](https://www.bernardes.com.br/cursos/hardening/) <br>
+[Windows Privilege Escalation for Beginners](https://www.udemy.com/course/windows-privilege-escalation-for-beginners/) <br>
 
 **Hardening**
 
