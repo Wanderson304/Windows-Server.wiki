@@ -5,3 +5,8 @@ Comando para mapear pasta <br>
 
 [Mapear Unidade De Rede Com Drive Maps](https://www.youtube.com/watch?v=MMrfRpv-AZI&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=18) <br>
 [Configurando Pasta Base no Windows Server 2008 R2](https://risaltte.wordpress.com/2017/11/21/configurando-pasta-base-no-windows-server-2008-r2/) <br>
+
+**Outros**
+
+1 - [COMO COMPARTILHAR ARQUIVOS EM UMA REDE LOCAL NO WINDOWS 10](https://www.youtube.com/watch?v=h7Kkw3ZYhvc) <br>
+2 - [Curso Windows Server 2012 R2 - Como compartilhar pasta na rede com Windows Server 2012 R2](https://www.youtube.com/watch?v=kXx7yEoJgzk)<br>
