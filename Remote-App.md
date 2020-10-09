@@ -3,6 +3,10 @@
 
 [Documentação Área de Trabalho Virtual ](https://docs.microsoft.com/pt-br/azure/virtual-desktop/overview) <br>
 
+**Treinamentos**
+
+1 - [Serie Remote Desktop Services 2012 R2](https://www.udemy.com/course/serie-rds-2012-r2/) <br>
+
 **Artigos**
 
 [Como configurar o aplicativo Microsoft Remote Desktop](https://www.tecmundo.com.br/acesso-remoto/45887-como-configurar-o-aplicativo-microsoft-remote-desktop.htm) <br>
