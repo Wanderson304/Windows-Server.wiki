@@ -10,3 +10,4 @@ Comando para mapear pasta <br>
 
 1 - [COMO COMPARTILHAR ARQUIVOS EM UMA REDE LOCAL NO WINDOWS 10](https://www.youtube.com/watch?v=h7Kkw3ZYhvc) <br>
 2 - [Curso Windows Server 2012 R2 - Como compartilhar pasta na rede com Windows Server 2012 R2](https://www.youtube.com/watch?v=kXx7yEoJgzk)<br>
+3 - [Compartilhamento e Permissões de Acesso a Arquivos e Pastas no Windows Server 2012](https://www.youtube.com/watch?v=6mMct0HRe54) <br>
