@@ -15,4 +15,5 @@ Comando para mapear pasta <br>
 
 1 - [Mapeando unidade de rede usando GPO no Windows Server 2016](http://www.andreruschel.com/2018/08/mapeando-unidade-de-rede-usando-gpo-no.html) <br>
 2 - [Mapear Unidade De Rede Com Drive Maps](https://www.youtube.com/watch?v=MMrfRpv-AZI&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=18) <br>
+3 - [Política de Grupo para Mapear Unidade de Rede](https://techexpert.tips/pt-br/windows-pt-br/politica-de-grupo-para-mapear-unidade-de-rede/) <br>
 
