@@ -19,3 +19,10 @@
 [Perfil Temporário](https://www.youtube.com/watch?v=1-6uOYqps0A) <br>
 
 **Auditória de usuários** <br>
+
+[Planejar auditoria de acesso a arquivos](https://docs.microsoft.com/pt-br/windows-server/identity/solution-guides/plan-for-file-access-auditing) <br>
+
+**Template de usuáio** <br>
+
+[Criar um usuário modelo Win Server 2016](https://purainfo.com.br/video-criando-um-usuario-template-no-ad-windows-server-2016/) <br>
+[Vídeo criar um usuário modelo Win Server 2012](https://www.youtube.com/watch?v=ypXMWRGRwas) <br>
