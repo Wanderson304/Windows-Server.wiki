@@ -18,3 +18,7 @@
 [Active Directory - Backup e Restauração](https://www.udemy.com/course/active-directory-backup-e-restauracao/) <br>
 [COMO FAZER O BACKUP DO DHCP](https://www.youtube.com/watch?v=sRWkg8IBPUc&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=25) <br>
 [Backup Restore do Windows Server e Backup Restore do Active Directory](https://juliobattisti.com.br/loja/sdetalhecurso.asp?CodigoLivro=CONL000483&fbclid=IwAR3yCYsLCM1MNikVlETpJWMZVs5rECprympewYWV6dXMg3Tk2Ka3dewDBwg) <br>
+
+**Outros**
+
+[Fazer backup da base de dados do ADDS pela ferramenta ntdsutil (pt-BR)](https://social.technet.microsoft.com/wiki/contents/articles/4252.fazer-backup-da-base-de-dados-do-adds-pela-ferramenta-ntdsutil-pt-br.aspx) <br>
