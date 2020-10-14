@@ -16,3 +16,4 @@
 
 [Como instalar impressora via GPO Windows Server 2016 e Windows 10](https://www.youtube.com/watch?v=2m5kG6czddo) <br>
 [Como Mapear Impressoras Por GPO](https://www.youtube.com/watch?v=PvV39cO0zRU) <br>
+[Mapear impressora de rede via GPO no Windows Server 2012 R2 com cliente Windows 10](https://www.youtube.com/watch?v=wbl2MLJboaQ) <br>
