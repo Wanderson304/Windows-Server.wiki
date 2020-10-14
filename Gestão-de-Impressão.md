@@ -15,3 +15,4 @@
 [Como Configurar um Servidor de Impressão no Windows Server 2012 R2](https://dataunique.com.br/blog/como-configurar-um-servidor-de-impressao-no-windows-server-2012-r2/) <br>
 
 [Como instalar impressora via GPO Windows Server 2016 e Windows 10](https://www.youtube.com/watch?v=2m5kG6czddo) <br>
+[Como Mapear Impressoras Por GPO](https://www.youtube.com/watch?v=PvV39cO0zRU) <br>
