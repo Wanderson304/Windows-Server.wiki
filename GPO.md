@@ -23,6 +23,6 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 - Exibir todas as politicas de grupo [Saiba mais](https://docs.microsoft.com/pt-br/windows-server/administration/windows-commands/gpresult) / [Mais parametros](https://uniacademy.com.br/como-utilizar-o-comando-gpresult-corretamente-2/)<br>
 -- gpresult  <br>
 
+**Outros**
 
-
-
+[Windows Server 2012: Como criar políticas de grupo?](https://pplware.sapo.pt/microsoft/windows/windows-server-2012-como-criar-politicas-de-grupo/#:~:text=Para%20criar%20uma%20politica%20basta,%C3%A0%20pol%C3%ADtica%20a%20ser%20criada.) <br>
