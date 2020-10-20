@@ -12,3 +12,7 @@
 [Serie Remote Desktop Services 2012 R2](https://www.udemy.com/course/serie-rds-2012-r2/) <br>
 
 [Vinculado a Remote-App](https://github.com/Wanderson304/Windows-Server/wiki/Remote-App) <br>
+
+**Outros**
+
+[Como Implantar o Windows Virtual Desktop para trabalho Home Office | Guilherme Maia](https://www.youtube.com/watch?v=PDCKeuqhOuc) <br>
