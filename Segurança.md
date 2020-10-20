@@ -4,6 +4,7 @@
 [Securing Windows Server 2016](https://www.udemy.com/course/securing-windows-server-2016/) <br>
 [Hardening em ambiente Windows Server](https://www.bernardes.com.br/cursos/hardening/) <br>
 [Windows Privilege Escalation for Beginners](https://www.udemy.com/course/windows-privilege-escalation-for-beginners/) <br>
+[Teste de Invasão em Servidores Windows](https://www.youtube.com/watch?v=8V3m2oiEPjI&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=34) <br>
 
 **Hardening**
 
