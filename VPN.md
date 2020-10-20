@@ -2,6 +2,7 @@
 
 [Gerenciar Acesso Remoto](https://docs.microsoft.com/pt-br/windows-server/remote/remote-access/ras/manage-remote-access) <br>
 
+0 - [Visão geral de VPN](https://www.youtube.com/watch?v=cumnQfp6pWU) <br>
 1 - [Bem-vindo ao Kit de Administração do Gerenciador de conexões](https://forsenergy.com/pt-br/cmak_ops/html/073bbcf5-2e4d-489c-9595-42b27c371092.htm) <br>
 2 - [Como criar arquivo **CMAK** para **VPN**](https://www.youtube.com/watch?v=gY9eyefXADo) <br>
 3 - [Como configurar uma conexão VPN no Windows?](https://www.marcoandrade.com.br/como-configurar-uma-conexao-vpn-no-windows/#:~:text=Uma%20VPN%20%E2%80%9CRede%20Virtual%20Privada,dados%20de%20uma%20rede%20privada.&text=Todo%20o%20tr%C3%A1fego%20da%20rede%20%C3%A9%20enviado%20por%20uma%20conex%C3%A3o%20segura.) <br>
