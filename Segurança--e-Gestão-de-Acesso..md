@@ -8,3 +8,7 @@
 [Introdução aos cartões inteligentes virtuais: guia passo a passo](https://docs.microsoft.com/pt-br/windows/security/identity-protection/virtual-smart-cards/virtual-smart-card-get-started) <br>
 
 **Restrição de acesso - Horarias - Dia - Nível**
+
+**Administração Admin**
+
+[Customizando permissões e acesso de administradores locais](https://www.youtube.com/watch?v=S-vds5o3lec&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=66) <br>
