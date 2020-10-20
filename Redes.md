@@ -3,5 +3,6 @@
 **Treinametos** <br>
 
 [Windows Server 2008 - Infraestrutura de Rede](https://www.udemy.com/course/exambr-70642/) <br>
+[Segurança em redes Microsoft](https://www.youtube.com/watch?v=bZSU3kZ-CW4&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=72) <br>
 
 **Configuração e Solução de Problemas**
