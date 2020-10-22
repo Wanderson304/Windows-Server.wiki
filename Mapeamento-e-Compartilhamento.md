@@ -11,7 +11,7 @@
 **Mapeamento de Unidades** 
 
 Comando para mapear pasta <br>
-- Net use W: \\ip do servidor\[pasta] <br>
+- Net use W: \\[caminho da pasta] <br>
 
 1 - [Mapeando unidade de rede usando GPO no Windows Server 2016](http://www.andreruschel.com/2018/08/mapeando-unidade-de-rede-usando-gpo-no.html) <br>
 2 - [Mapear Unidade De Rede Com Drive Maps](https://www.youtube.com/watch?v=MMrfRpv-AZI&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=18) <br>
