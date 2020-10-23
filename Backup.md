@@ -23,3 +23,4 @@
 
 [Fazer backup da base de dados do ADDS pela ferramenta ntdsutil (pt-BR)](https://social.technet.microsoft.com/wiki/contents/articles/4252.fazer-backup-da-base-de-dados-do-adds-pela-ferramenta-ntdsutil-pt-br.aspx) <br>
 [Instalar o Windows Server Backup pelo PowerShell no Windows Server 2016](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/36027.instalar-o-windows-server-backup-pelo-powershell-no-windows-server-2016.aspx) <br>
+[10 comandos para backup do Windows Server pela linha de comandos](http://www.bosontreinamentos.com.br/microsoft-windows-server/10-comandos-backup-do-windows-server-pela-linha-de-comandos/) <br>
