@@ -18,6 +18,8 @@
 [Perfil Mandatório](https://www.youtube.com/watch?v=iKh1cMbRgPQ) <br>
 [Perfil Temporário](https://www.youtube.com/watch?v=1-6uOYqps0A) <br>
 
+[**Como implantar Perfis de Usuários Móveis**](https://docs.microsoft.com/pt-br/windows-server/storage/folder-redirection/deploy-roaming-user-profiles) <br>
+
 **Auditória de usuários** <br>
 
 [Planejar auditoria de acesso a arquivos](https://docs.microsoft.com/pt-br/windows-server/identity/solution-guides/plan-for-file-access-auditing) <br>
