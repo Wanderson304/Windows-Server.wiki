@@ -1,5 +1,9 @@
 **Gestão de Armazenamento**
 
+**Documentação**
+
+[Visão geral do Gerenciamento de disco](https://docs.microsoft.com/pt-br/windows-server/storage/disk-management/overview-of-disk-management) <br>
+
 **Cursos**
 
 [Configurando Storage](https://www.wenzcursos.com.br/courses/configurando-storage-no-windows-server-2016) <br>
