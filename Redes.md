@@ -6,3 +6,6 @@
 [Segurança em redes Microsoft](https://www.youtube.com/watch?v=bZSU3kZ-CW4&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=72) <br>
 
 **Configuração e Solução de Problemas**
+
+[Sete comandos para realizar troubleshooting de redes](https://thiagoti.wordpress.com/2013/07/16/sete-comandos-para-realizar-troubleshooting-de-redes/) <br>
+[]() <br>
