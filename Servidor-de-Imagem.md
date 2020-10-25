@@ -8,6 +8,7 @@
 1 - [Instalações Remotas do Windows – Essencial](https://www.bernardes.com.br/cursos/wds/) <br>
 2 - [Curso Windows Deployment Services - WDS](https://cursosdetionline.com/curso/serie-wds-2016/) <br>
 3 - [Windows Deployment Services: Build Your Server From Scratch](https://www.udemy.com/course/wds-server/) <br>
+
 **Artigos/Documentos**
 
 [Começar a usar o MDT](https://docs.microsoft.com/pt-br/windows/deployment/deploy-windows-mdt/get-started-with-the-microsoft-deployment-toolkit) <br>
