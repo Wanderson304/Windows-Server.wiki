@@ -21,3 +21,7 @@ Comando para mapear pasta <br>
 
 [Criar pasta base](http://www.bosontreinamentos.com.br/microsoft-windows-server/criar-pasta-base-para-os-usuarios-no-windows-server-2012/) <br>
 [Pasta Base com Segurança ](http://professorramos.com/index.php/administrando-windows-server-2016-pasta-base-com-seguranca/) <br>
+
+**Comandos**
+
+[NET SHARE command](http://www.maxi-pedia.com/net+share+command+share+folder#:~:text=The%20NET%20SHARE%20command%20is,use%20the%20NET%20USE%20command.) <br>
