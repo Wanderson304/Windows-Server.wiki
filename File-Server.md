@@ -5,7 +5,8 @@
 
 **Formação**
 
-[Servidor de Arquivos Windows Server 2016 + STORAGE+ 2 Cursos](https://www.udemy.com/course/servidor-de-arquivos-com-o-windows-server-2016-storage/) <br>
+1 - [Servidor de Arquivos Windows Server 2016 + STORAGE+ 2 Cursos](https://www.udemy.com/course/servidor-de-arquivos-com-o-windows-server-2016-storage/) <br>
+2 - [Dominando Servidores de Arquivos Windows](https://www.bernardes.com.br/cursos/dominando-servidores-de-arquivos-windows/) <br>
 
 **Outros**
 
