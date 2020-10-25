@@ -5,3 +5,7 @@
 **Outros**
 
 [Operações práticas no gerenciamento de discos e volumes](https://www.juliobattisti.com.br/artigos/w3kcc/capitulo10/03.asp) <br>
+**Gestão de cota de pasta**
+[“Tudo” Sobre Gerenciamento de Discos no Windows Server 2008 R2](https://renanpro.wordpress.com/2009/05/16/tudo-sobre-gerenciamento-de-discos-no-windows-server-2008-r2/) <br>
+[Gerenciamento de Disco no Windows Server 2012 Server Core](https://www.douglasqsantos.com.br/doku.php/gerenciamento_de_disco_windows_server_2012_server_core_pt_br) <br>
+[Como estender o volume no Windows Server 2012?](https://pt.partition-magic-server.com/windows-server-2012/how-to-extend-volume.html) <br>
