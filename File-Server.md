@@ -1,7 +1,7 @@
 
 **File Server**
 
-[Documentação de armazenamento do Windows Server](https://docs.microsoft.com/pt-br/windows-server/storage/storage) <br>
+[Documentação]() <br>
 
 **Formação**
 
