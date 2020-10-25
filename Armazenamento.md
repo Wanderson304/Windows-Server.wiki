@@ -2,6 +2,7 @@
 
 **Documentação**
 
+[Documentação de armazenamento do Windows Server](https://docs.microsoft.com/pt-br/windows-server/storage/storage) <br>
 [Visão geral do Gerenciamento de disco](https://docs.microsoft.com/pt-br/windows-server/storage/disk-management/overview-of-disk-management) <br>
 
 **Cursos**
