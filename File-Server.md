@@ -10,4 +10,5 @@
 **Outros**
 
 [Sistema de Arquivos Distribuídos - Visão geral de Namespaces DFS](https://docs.microsoft.com/pt-br/windows-server/storage/dfs-namespaces/dfs-overview) <br>
+[Sistema de Arquivos Distribuídos - Visão geral sobre a Replicação do DFS](https://docs.microsoft.com/pt-br/windows-server/storage/dfs-replication/dfsr-overview) <br>
 
