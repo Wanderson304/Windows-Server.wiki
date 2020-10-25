@@ -6,6 +6,8 @@
 2 - [Microsoft 70-741 - Rede com Windows Server 2016](https://www.udemy.com/course/rede-com-windows-server-2016-70-741-prep/) <br>
 3 - [Segurança em redes Microsoft](https://www.youtube.com/watch?v=bZSU3kZ-CW4&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=72) <br>
 
+[Formação em Redes](https://github.com/Wanderson304/GSTI-Redes/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+
 **Configuração e Solução de Problemas**
 
 [Sete comandos para realizar troubleshooting de redes](https://thiagoti.wordpress.com/2013/07/16/sete-comandos-para-realizar-troubleshooting-de-redes/) <br>
