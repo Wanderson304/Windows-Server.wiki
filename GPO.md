@@ -31,6 +31,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Tutorial Completo – Como bloquear dispositivos de armazenamento USB via Group Police Object (GPO)](https://thaleskuvabata.wordpress.com/2012/10/25/tutorial-completo-como-bloquear-dispositivos-de-armazenamento-usb-via-group-police-object-gpo/) <br>
 [Aplicar Filtro em GPO](https://flatfeefsbo.com/pt/microsoft/168-applying-wmi-filter-to-group-policy.html) <br>
 [GPO - precedência, herança, bloqueio e imposição](https://www.youtube.com/watch?v=3n8uddq3Ays) <br>
+[GPO - Herança, Precedência e Imposição de GPOs no Windows Server 2008 R2](https://www.youtube.com/watch?v=TwAo3kcPL0Q) <br>
 [BGINFO por GPO](https://www.youtube.com/watch?v=VI9j-aYfURI) <br>
 
 [Instalar Software via GPO - Parte 1](https://www.youtube.com/watch?v=9GcbtDqqDlI) <br>
