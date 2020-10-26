@@ -13,7 +13,10 @@
 
 [Começar a usar o MDT](https://docs.microsoft.com/pt-br/windows/deployment/deploy-windows-mdt/get-started-with-the-microsoft-deployment-toolkit) <br>
 [Criar uma imagem de referência do Windows 10](https://docs.microsoft.com/pt-br/windows/deployment/deploy-windows-mdt/create-a-windows-10-reference-image) <br>
-
 [Criando uma imagem personalizada Windows para Servidor WDS](https://dataunique.com.br/blog/criando-uma-imagem-personalizada-windows-para-servidor-wds/) <br>
-[]() <br> 
+[Criar Iso Fácil do Windows10 Com Todos Os Programas ](https://www.youtube.com/watch?v=n91pjbMdnwE) <br>
+[Como criar uma imagem do windows com o office 2013](https://www.youtube.com/watch?v=QH6OsXN-qn4) <br> 
+[Criar uma Instalação Personalizada do Windows a partir de um computador modelo](https://nvlan.com.br/comunidade/criar-uma-instalacao-personalizada-do-windows-a-partir-de-um-computador-modelo/)
+
+
  
