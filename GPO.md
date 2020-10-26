@@ -30,3 +30,6 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Criando atalho para diversas estações via GPO](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/30229.criando-atalho-para-diversas-estacoes-via-gpo.aspx) <br>
 [Tutorial Completo – Como bloquear dispositivos de armazenamento USB via Group Police Object (GPO)](https://thaleskuvabata.wordpress.com/2012/10/25/tutorial-completo-como-bloquear-dispositivos-de-armazenamento-usb-via-group-police-object-gpo/) <br>
 [Aplicar Filtro em GPO](https://flatfeefsbo.com/pt/microsoft/168-applying-wmi-filter-to-group-policy.html) <br>
+
+[Instalar Software via GPO - Parte 1](https://www.youtube.com/watch?v=9GcbtDqqDlI) <br>
+[Instalar Software via GPO - Parte 2](https://www.youtube.com/watch?v=LYbS7NV_Sy0) <br>
