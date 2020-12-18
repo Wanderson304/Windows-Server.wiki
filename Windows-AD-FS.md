@@ -9,4 +9,5 @@
 [Configurando o ADFS como um provedor de identidade](https://www.ibm.com/support/knowledgecenter/pt-br/SSCT62/com.ibm.iamservice.doc/tasks/adfs_idsource.html) 
 [Configurar usando o AD FS](https://www.lifesize.com/pt/help/admin-console/account-settings/single-sign-on/adfs)
 [Guia de configuração SAML para ADFS](https://help.blackboard.com/pt-br/Learn/Administrator/SaaS/Authentication/Implement_Authentication/SAML_Authentication_Provider_Type/SAML_Setup_Guide_for_ADFS)
+[Exemplo: Federação direta com Serviços de Federação do Active Directory (AD FS) (AD FS) (visualização)](https://docs.microsoft.com/pt-br/azure/active-directory/external-identities/direct-federation-adfs) <br>
 
