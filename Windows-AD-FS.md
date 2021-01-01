@@ -11,3 +11,6 @@
 [Guia de configuração SAML para ADFS](https://help.blackboard.com/pt-br/Learn/Administrator/SaaS/Authentication/Implement_Authentication/SAML_Authentication_Provider_Type/SAML_Setup_Guide_for_ADFS)
 [Exemplo: Federação direta com Serviços de Federação do Active Directory (AD FS) (AD FS) (visualização)](https://docs.microsoft.com/pt-br/azure/active-directory/external-identities/direct-federation-adfs) <br>
 
+**SSO - Single Sign-On** 
+
+
