@@ -1,5 +1,7 @@
 **VPN**
 
+[Doc acesso remoto Windows Server](https://docs.microsoft.com/pt-br/windows-server/remote/) <br>
+[Doc VPN Windows Serve](https://docs.microsoft.com/en-us/windows-server/remote/remote-access/vpn/vpn-top) <br>
 [Gerenciar Acesso Remoto](https://docs.microsoft.com/pt-br/windows-server/remote/remote-access/ras/manage-remote-access) <br>
 
 0 - [Visão geral de VPN](https://www.youtube.com/watch?v=cumnQfp6pWU) <br>
