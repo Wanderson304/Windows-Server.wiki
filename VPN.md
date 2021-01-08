@@ -13,3 +13,7 @@
 5 - [Inst. uma infra. simples para acesso a VPN com segurança do NPS no Windows Server 2012 R2](https://www.youtube.com/watch?v=TgdCIYWHGSw) <br>
 6 - [Servidor Windows com VPN](https://www.youtube.com/watch?v=NT8dUryaL3c) <br>
 
+
+**Outros**
+
+[Permitir acesso para usuário não administrador](https://qastack.com.br/superuser/1111432/grant-rdp-access-to-non-admin-user) <br>
