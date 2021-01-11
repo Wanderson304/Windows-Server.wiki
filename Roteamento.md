@@ -11,4 +11,4 @@ Tabelas de roteamento](https://www.juliobattisti.com.br/artigos/windows/tcpip_p6
 [Roteamento Com Windows Server 2008 R2 (Rota Estática e Linha de Comando)](https://www.youtube.com/watch?v=_prW6I9b21w) <br>
 [Curso Windows Server 2016 - Roteador X Default Gateway](https://www.youtube.com/watch?v=u1hx2NqeMUg) <br>
 [Tutorial Configuração Roteamento Windows server 2016 Core](https://www.youtube.com/watch?v=MTf7OCN-1ic) <br>
-[]() <br>
+[Examinando Rotas de Rede](https://raphaelaristides.wordpress.com/2012/07/25/examinando-rotas-de-rede/) <br>
