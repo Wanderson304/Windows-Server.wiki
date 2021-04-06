@@ -4,3 +4,5 @@
 [As melhores práticas de auditoria para Windows Server](https://www.redbelt.com.br/blog/2020/07/23/as-melhores-praticas-de-auditoria-para-windows-server/) <br>
 
 **Auditoria de Acesso**
+
+[https://www.youtube.com/watch?v=7SKm2qJlTVw](Windows Server 2012 - Criando auditoria de acesso a objetos) <br>
