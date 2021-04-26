@@ -1,6 +1,8 @@
 **Área de trabalho remota**
 
 [Doc RDP](https://docs.microsoft.com/pt-br/windows-server/remote/remote-desktop-services/welcome-to-rds) <br>
+[Tool Remote Desktop Connection Manager](https://www.youtube.com/watch?v=pvNgZ4d3Ddo) <br>
+[Tool Remote Desktop Connection Manager - BAIXAR](https://www.scom2k7.com/remote-desktop-connection-manager-2-7/) <br>
 
 
 **Outros**
