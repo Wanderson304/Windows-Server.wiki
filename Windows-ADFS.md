@@ -4,10 +4,10 @@
 
 **Formação**
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[ADFS Windows Server 2016](https://www.youtube.com/watch?v=edC0nVv7E3c) <br>
+[ADFS management (Federation Services)](https://www.youtube.com/watch?v=TM4y938mWdA) <br>
+[ADFS 2016](https://www.youtube.com/watch?v=TlzH0wnPD2I) <br>
+
 **Outros**
 
 [Associado a AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
