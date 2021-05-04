@@ -2,6 +2,12 @@
 
 [Doc ADFS](https://docs.microsoft.com/pt-br/windows-server/identity/active-directory-federation-services) <br>
 
+**Formação**
+
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
 **Outros**
 
 [Associado a AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
