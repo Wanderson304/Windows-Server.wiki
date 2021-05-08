@@ -25,6 +25,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 
 **Outros**
 
+[Conheça as GPOs que não podem faltar em seu ambiente](https://dicasdeinfra.com.br/conheca-as-gpos-que-nao-podem-faltar-em-seu-ambiente/)<br>
 [Windows Server 2012: Como criar políticas de grupo?](https://pplware.sapo.pt/microsoft/windows/windows-server-2012-como-criar-politicas-de-grupo/#:~:text=Para%20criar%20uma%20politica%20basta,%C3%A0%20pol%C3%ADtica%20a%20ser%20criada.) <br>
 [Criando atalhos no Desktop via GPO](https://thaleskuvabata.wordpress.com/2012/10/15/criando-atalhos-no-desktop-via-gpo/) <br>
 [Criando atalho para diversas estações via GPO](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/30229.criando-atalho-para-diversas-estacoes-via-gpo.aspx) <br>
