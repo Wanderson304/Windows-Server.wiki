@@ -8,14 +8,14 @@
 [ADFS management (Federation Services)](https://www.youtube.com/watch?v=TM4y938mWdA) <br>
 [ADFS 2016](https://www.youtube.com/watch?v=TlzH0wnPD2I) <br>
 
+[Associado a AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
+
 **Outros**
 
 [ADFS single sign on part 1 windows server 2016 - 20742B M10](https://www.youtube.com/watch?v=Brp_aG0GWq4) <br>
 [ADFS single sign on part 2 windows server 2016 - 20742B M10](https://www.youtube.com/watch?v=-Zvc69JTQ6k) <br>
 [ADFS single sign on part 3 windows server 2016 - 20742B M10](https://www.youtube.com/watch?v=B-yLC_B89vM) <br>
 [ADFS - Active Directory Federation Service - Claim based Identity](https://www.youtube.com/watch?v=mIPqdPyfuNw&list=PL8wOlV8Hv3o9uHl0XFfI6_katp6BXNVjb) <br>
-
-[Associado a AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
 
 [Office 365 Labs - AD FS explained](https://www.youtube.com/watch?v=FWZw0hc4o8k) <br>
 [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) <br>
