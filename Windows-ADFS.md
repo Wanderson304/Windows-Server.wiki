@@ -4,7 +4,6 @@
 
 **Formação**
 
-[ADFS Windows Server 2016](https://www.youtube.com/watch?v=edC0nVv7E3c) <br>
 [ADFS management (Federation Services)](https://www.youtube.com/watch?v=TM4y938mWdA) <br>
 [ADFS 2016](https://www.youtube.com/watch?v=TlzH0wnPD2I) <br>
 
