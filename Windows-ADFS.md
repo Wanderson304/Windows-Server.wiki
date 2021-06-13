@@ -10,6 +10,10 @@
 
 **Outros**
 
+[ADFS single sign on part 1 windows server 2016 - 20742B M10](https://www.youtube.com/watch?v=Brp_aG0GWq4) <br>
+[ADFS single sign on part 2 windows server 2016 - 20742B M10](https://www.youtube.com/watch?v=-Zvc69JTQ6k) <br>
+[ADFS single sign on part 3 windows server 2016 - 20742B M10](https://www.youtube.com/watch?v=B-yLC_B89vM) <br>
+
 [Associado a AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
 
 [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) <br>
