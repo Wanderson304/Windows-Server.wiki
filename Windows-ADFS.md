@@ -17,6 +17,7 @@
 
 [Associado a AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
 
+[Office 365 Labs - AD FS explained](https://www.youtube.com/watch?v=FWZw0hc4o8k) <br>
 [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) <br>
 [Vinculado a GSI Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/Forma%C3%A7%C3%A3o) <br>
 [Configurando o ADFS como um provedor de identidade](https://www.ibm.com/support/knowledgecenter/pt-br/SSCT62/com.ibm.iamservice.doc/tasks/adfs_idsource.html) 
