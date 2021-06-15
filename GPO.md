@@ -5,7 +5,8 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 
 **Treinamentos**
 
-[Tudo Sobre GPOs no Windows Server 2008 e 2012](https://www.youtube.com/watch?v=UoxGuk5BDs0) <br>
+1 - [Tudo Sobre GPOs no Windows Server 2008 e 2012](https://www.youtube.com/watch?v=UoxGuk5BDs0) <br>
+2 - [GPO para Windows Server 2016 - MCSA + 02 Cursos Brindes](https://www.udemy.com/course/gpo-para-windows-server-2016-mcsa/) <br>
 
 
 **Livros**<br>
