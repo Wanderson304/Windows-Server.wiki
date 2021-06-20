@@ -14,4 +14,5 @@
 [Repadmin.exe]() - Ultilitário de diagnostico de replicação <br>
 [Ntfrsutil.exe]() - Utilitário de Serviço de replicação de arquivos <br>
 [Replmon.exe]() - Monitor de replicação do Active Directory <br>
+[Trobleshooting DNS](https://www.udemy.com/course/gerenciamento-avancado-e-recuperacao-do-active-directory/learn/lecture/13675050#overview) <br>
 
