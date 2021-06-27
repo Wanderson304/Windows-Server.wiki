@@ -1,6 +1,6 @@
 **Windows ADFS**
 
-[Doc ADFS](https://docs.microsoft.com/pt-br/windows-server/identity/active-directory-federation-services) - [Parei AQUI](https://docs.microsoft.com/pt-br/windows-server/identity/ad-fs/design/federation-server-farm-using-wid)<br>
+[Doc ADFS](https://docs.microsoft.com/pt-br/windows-server/identity/active-directory-federation-services) - [Parei AQUI](https://docs.microsoft.com/pt-br/windows-server/identity/ad-fs/ad-fs-deployment)<br>
 
 **Formação**
 
