@@ -16,3 +16,7 @@
 **Outros**
 
 [Como Implantar o Windows Virtual Desktop para trabalho Home Office | Guilherme Maia](https://www.youtube.com/watch?v=PDCKeuqhOuc) <br>
+
+**Erros**
+
+[A sessão remota foi desconectada porque não há licenças de acesso de cliente ao Terminal Server disponível para este computador.](https://www.oobj.com.br/bc/article/licen%C3%A7a-terminal-server-conex%C3%A3o-de-%C3%81rea-de-trabalho-remota-62.html) <br>
