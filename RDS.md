@@ -16,6 +16,7 @@
 **Outros**
 
 [Como Implantar o Windows Virtual Desktop para trabalho Home Office | Guilherme Maia](https://www.youtube.com/watch?v=PDCKeuqhOuc) <br>
+[Coletânea de explicações sobre GPO](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TerminalServer::TS_SESSIONS_Idle_Limit_1&Language=pt-br#) <br>
 
 **Erros**
 
