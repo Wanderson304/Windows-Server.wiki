@@ -18,7 +18,7 @@
 [Criar Iso Fácil do Windows10 Com Todos Os Programas - #2](https://www.youtube.com/watch?v=vP-VGIOc3MI) <br>
 [Como criar uma imagem do windows com o office 2013](https://www.youtube.com/watch?v=QH6OsXN-qn4) <br> 
 [Criar uma Instalação Personalizada do Windows a partir de um computador modelo](https://nvlan.com.br/comunidade/criar-uma-instalacao-personalizada-do-windows-a-partir-de-um-computador-modelo/)<br>
-[**AOMEI Image Deploy** ](https://dicasdeinfra.com.br/aomei-image-deploy-saiba-como-instalar-o-sistema-em-varios-computadores-de-uma-so-vez/?utm_source=facebook&utm_medium=post&utm_campaign=&fbclid=IwAR3-WOO1HBwbG1De83Ox-DB_FlBYml2QAYeZwrHPsUl89mws58Kst8Cpj4A) <br>
+
 
 
  
