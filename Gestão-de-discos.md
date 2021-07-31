@@ -4,6 +4,7 @@
 
 **Outros**
 
+[Como usar o Diskpart para excluir, limpar ou estender partições de disco](https://uniacademy.com.br/como-usar-o-diskpart-para-excluir-limpar-ou-estender-particoes-de-disco-2/) <br>
 [Operações práticas no gerenciamento de discos e volumes](https://www.juliobattisti.com.br/artigos/w3kcc/capitulo10/03.asp) <br>
 
 **Gestão de cota de pasta**
