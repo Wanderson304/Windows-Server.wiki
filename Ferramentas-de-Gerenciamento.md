@@ -6,6 +6,7 @@
 [Sysinternals System](https://docs.microsoft.com/en-us/sysinternals/downloads/system-information) - Ferramentas de linha de comando para o Windows Server e Desktop<br> 
 [Gerenciar serviços do Windows](https://docs.microsoft.com/pt-br/windows-server/administration/windows-commands/sc-config) <br>
 [repadm](https://docs.microsoft.com/pt-br/troubleshoot/windows-server/identity/replications-fail-with-error-5) - Checar replicação de AD<br>
+[DISM](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/dism-image-management-command-line-options-s14) - Gerenciamento em linha de comando<br>
 
 **_Replicação_**
 
