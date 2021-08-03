@@ -24,7 +24,8 @@ Associado a [GSI Gestao de Identidade Microsoft](https://github.com/Wanderson304
 [Vinculado a GSI Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/Forma%C3%A7%C3%A3o) <br>
 [Configurando o ADFS como um provedor de identidade](https://www.ibm.com/support/knowledgecenter/pt-br/SSCT62/com.ibm.iamservice.doc/tasks/adfs_idsource.html) 
 [Configurar usando o AD FS](https://www.lifesize.com/pt/help/admin-console/account-settings/single-sign-on/adfs)
-[Guia de configuração SAML para ADFS](https://help.blackboard.com/pt-br/Learn/Administrator/SaaS/Authentication/Implement_Authentication/SAML_Authentication_Provider_Type/SAML_Setup_Guide_for_ADFS)
+[Guia de configuração SAML para ADFS](https://help.blackboard.com/pt-br/Learn/Administrator/SaaS/Authentication/Implement_Authentication/SAML_Authentication_Provider_Type/SAML_Setup_Guide_for_ADFS)<br>
 [Exemplo: Federação direta com Serviços de Federação do Active Directory (AD FS) (AD FS) (visualização)](https://docs.microsoft.com/pt-br/azure/active-directory/external-identities/direct-federation-adfs) <br>
+[Configuring ADFS for Office 365: A Step-By-Step Guide](https://www.youtube.com/watch?v=yadLYc8kpRU) <br>
 
 
