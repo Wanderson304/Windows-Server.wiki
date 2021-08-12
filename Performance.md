@@ -1,6 +1,6 @@
 **Performance**
 
-[Curso Análise de performance em servidores Windows](https://microsoftclub.club.hotmart.com/lesson/V4V06NZy72/performance-em-servidores-windows) <br>
+[Curso Análise de performance em servidores Windows](https://microsoftclub.club.hotmart.com/lesson/V4V06NZy72/performance-em-servidores-windows) - 1.1 Serviços, Funções e Rotinas - ... <br>
 
 **Outros**
 
