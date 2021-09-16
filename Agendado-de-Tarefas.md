@@ -1,0 +1,8 @@
+**Agendado de Tarefas**
+
+[Como agendar uma tarefa no Windows](https://www.softdownload.com.br/como-automatizar-execucao-de-programas.html) <br>
+[Agendando tarefas no Windows Server 2012](https://atendimento.redehost.com.br/hc/pt-br/articles/210816987-Agendando-tarefas-no-Windows-Server-2012) <br>
+[Windows Server 2012 - Agendando e executando o backup do SystemState](https://www.youtube.com/watch?v=XwCf-r6CXVg) <br>
+[CRIANDO UM AGENDAMENTO DE TAREFAS - WINDOWS SERVER 2016](https://billing.adentrocloud.com.br/index.php?rp=/knowledgebase/298/Criando-um-Agendamento-de-Tarefas---Windows-Server-2016.html)
+
+**Outros**
