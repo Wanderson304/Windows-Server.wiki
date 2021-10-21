@@ -28,3 +28,7 @@
 
 [Criar um usuário modelo Win Server 2016](https://purainfo.com.br/video-criando-um-usuario-template-no-ad-windows-server-2016/) <br>
 [Vídeo criar um usuário modelo Win Server 2012](https://www.youtube.com/watch?v=ypXMWRGRwas) <br>
+
+**Outros**
+
+[Powershell - Criar uma conta de usuário local](https://techexpert.tips/pt-br/powershell-pt-br/powershell-criar-uma-conta-de-usuario-local/) <br>
