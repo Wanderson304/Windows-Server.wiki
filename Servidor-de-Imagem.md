@@ -6,7 +6,8 @@
 0.3 - [CRIANDO IMAGENS PADRÃO LIKE A BOSS 1](https://www.youtube.com/watch?v=I7AHgXm6MVU&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=15) <br>
 0.2 - [CRIANDO IMAGENS PADRÃO LIKE A BOSS 2](https://www.youtube.com/watch?v=I7AHgXm6MVU&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=16) <br>
 1 - [Instalações Remotas do Windows – Essencial](https://www.bernardes.com.br/cursos/wds/) <br>
-2 - [Curso Windows Deployment Services - WDS](https://cursosdetionline.com/curso/serie-wds-2016/) <br>
+2.1 - [Curso Windows Deployment Services - WDS](https://cursosdetionline.com/curso/serie-wds-2016/) <br>
+2.2 - [Implantando wds na sua Empresa(Formatações de Pcs em Lote)](https://www.udemy.com/course/wds-na-sua-empresa-formatacoes-de-pcs-em-lote/?referralCode=29E7D2296A17076C6F4F&fbclid=IwAR2zc0IDM2RnZ3U5zO0Q3DaVzVjTf3JNu_fF3j9g3kdBEHXJWL74vU25cHk) <br>
 3 - [Windows Deployment Services: Build Your Server From Scratch](https://www.udemy.com/course/wds-server/) <br>
 
 **Outros**
