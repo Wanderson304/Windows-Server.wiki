@@ -1,5 +1,7 @@
 **Redes**
 
+[Doc Networking documentation](https://docs.microsoft.com/en-us/windows-server/networking/windows-server-supported-networking-scenarios) <br>
+
 **Treinametos** <br>
 
 1 - [Windows Server 2008 - Infraestrutura de Rede](https://www.udemy.com/course/exambr-70642/) - OK <br>
