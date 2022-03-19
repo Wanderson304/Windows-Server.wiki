@@ -18,3 +18,7 @@
 **Criptografia**
 
 [Tudo Sobre Criptografia no Windows Server - Teoria e Prática](https://www.udemy.com/course/tudo-sobre-criptografia-no-windows-server-teoria-e-pratica/) <br>
+
+**Outros**
+
+[AppLocker](https://docs.microsoft.com/pt-br/windows/security/threat-protection/windows-defender-application-control/applocker/applocker-policies-deployment-guide) <br>
