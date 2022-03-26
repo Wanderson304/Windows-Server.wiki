@@ -10,6 +10,7 @@
 [Curso Remote Desktop Services 2012 R2](https://itflix.eadplataforma.com/course/index/6/6#_) <br>
 [Remote Desktop Services 2012 R2](https://www.udemy.com/course/serie-rds-2012-r2/) <br>
 [Serie Remote Desktop Services 2012 R2](https://www.udemy.com/course/serie-rds-2012-r2/) <br>
+[Como Implementar e Gerenciar o Remote Desktop Services (RDS) no Windows Server 2019](https://diogomolina.com.br/imersao-remote-desktop-services-rds/?fbclid=IwAR1IcnAgAqQ3JeYW625bAUQLDZX8TzRsxYUYxnTF66fidYXFWF9UKtk2IpI) <br>
 
 [Vinculado a Remote-App](https://github.com/Wanderson304/Windows-Server/wiki/Remote-App) <br>
 
