@@ -1,6 +1,7 @@
 **Windows ADFS**
 
 [Doc ADFS](https://docs.microsoft.com/pt-br/windows-server/identity/active-directory-federation-services) - [Parei AQUI](https://docs.microsoft.com/pt-br/windows-server/identity/ad-fs/ad-fs-deployment)<br>
+[Doc Implatação](https://docs.microsoft.com/pt-br/windows-server/identity/ad-fs/deployment/windows-server-2012-r2-ad-fs-deployment-guide) <br>
 
 **Formação**
 
