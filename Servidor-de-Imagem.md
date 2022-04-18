@@ -20,6 +20,7 @@
 [Como criar uma imagem do windows com o office 2013](https://www.youtube.com/watch?v=QH6OsXN-qn4) <br> 
 [Criar uma Instalação Personalizada do Windows a partir de um computador modelo](https://nvlan.com.br/comunidade/criar-uma-instalacao-personalizada-do-windows-a-partir-de-um-computador-modelo/)<br>
 
+[**Assistente de Dell imagem**](https://www.dell.com/support/kbdoc/pt-br/000131217/dell-imageassist) <br>
 
 
  
