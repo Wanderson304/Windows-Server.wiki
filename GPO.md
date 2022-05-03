@@ -43,6 +43,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [GPO - precedência, herança, bloqueio e imposição](https://www.youtube.com/watch?v=3n8uddq3Ays) <br>
 [GPO - Herança, Precedência e Imposição de GPOs no Windows Server 2008 R2](https://www.youtube.com/watch?v=TwAo3kcPL0Q) <br>
 [GPO - Negar Politica de Grupo](https://wellingtonagapto.com.br/como-nao-aplicar-uma-gpo-em-um-grupo-ou-usuario-especifico-2/) <br>
+[GPO - Logoff de usuários de Rdesktop após período de inatividade](https://techexpert.tips/pt-br/windows-pt-br/gpo-logoff-usuarios-de-desktop-remoto-apos-um-periodo-de-inatividade/) <br>
 [BGINFO por GPO](https://www.youtube.com/watch?v=VI9j-aYfURI) <br>
 
 [Instalar Software via GPO - Parte 1](https://www.youtube.com/watch?v=9GcbtDqqDlI) <br>
