@@ -9,6 +9,7 @@
 [Configurando Storage](https://www.wenzcursos.com.br/courses/configurando-storage-no-windows-server-2016) <br>
 [Criando storage replica windows server 2016](https://www.wenzcursos.com.br/courses/criando-storage-replica-windows-server-2016) <br>
 [Windows Server - Criando RAID 0 e 1 + 02 Cursos Brindes](https://www.udemy.com/course/windows-server-raid-0-e-1/) <br>
+[Especialista em virtualização e servidores de arquivos](https://www.udemy.com/course/especialista-em-virtualizacao-e-servidores-de-arquivos/?referralCode=717695CBF779FD8936B0) <br>
 
 **Outros**
 
