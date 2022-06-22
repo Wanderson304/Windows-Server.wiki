@@ -10,6 +10,7 @@
 [Controle gratuito de todos os computadores da sua rede](https://www.youtube.com/watch?v=P9IosAxdNjE) <br>
 [Como resolver o erro de autenticação da área de trabalho remota RDP (Atualizações de CredSSP)](https://www.youtube.com/watch?v=xmrNso4qzWA) <br>
 [Resolvido - Conexão de Área de Trabalho Remota (RDP) PAROU de FUNCIONAR no Windows 7 SOLUÇÃO](https://www.youtube.com/watch?v=ZRZdsqEKDZg) <br>
+[Como usar o Microsoft Remote Desktop: guia definitivo](https://www.net-usb.com/pt/usb-over-rdp/how-to-connect-remote-desktop/) <br>
 
 **erros conhecidos**
 
