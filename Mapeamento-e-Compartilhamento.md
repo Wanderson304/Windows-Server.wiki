@@ -8,6 +8,9 @@
 2 - [Curso Windows Server 2012 R2 - Como compartilhar pasta na rede com Windows Server 2012 R2](https://www.youtube.com/watch?v=kXx7yEoJgzk)<br>
 3 - [Compartilhamento e Permissões de Acesso a Arquivos e Pastas no Windows Server 2012](https://www.youtube.com/watch?v=6mMct0HRe54) <br>
 
+4.1 [Vídeo 032 - Windows Server e Active Directory - Curso Grátis - Permissões NTFS e Compartilhamento](https://www.youtube.com/watch?v=5KW6RNt_RCo&list=PLqjSTsK75fSfjLfIziCiT65HUC5LgpLQS&index=33) <br>
+4.2 [Vídeo 033 - Windows Server e AD - Curso Grátis - Permissões NTFS e de Compartilhamento - Parte 2](https://www.youtube.com/watch?v=Y6GW6LVv5bA&list=PLqjSTsK75fSfjLfIziCiT65HUC5LgpLQS&index=34) <br>
+
 **Mapeamento de Unidades** 
 
 Comando para mapear pasta <br>
