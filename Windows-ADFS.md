@@ -28,5 +28,6 @@ Associado a [GSI Gestao de Identidade Microsoft](https://github.com/Wanderson304
 [Guia de configuração SAML para ADFS](https://help.blackboard.com/pt-br/Learn/Administrator/SaaS/Authentication/Implement_Authentication/SAML_Authentication_Provider_Type/SAML_Setup_Guide_for_ADFS)<br>
 [Exemplo: Federação direta com Serviços de Federação do Active Directory (AD FS) (AD FS) (visualização)](https://docs.microsoft.com/pt-br/azure/active-directory/external-identities/direct-federation-adfs) <br>
 [Configuring ADFS for Office 365: A Step-By-Step Guide](https://www.youtube.com/watch?v=yadLYc8kpRU) <br>
+[SINGLE SIGN ON - ADFS + AWS](https://www.youtube.com/watch?v=SjtukD4_jZA&list=PL4B7c4Ymzqw6q2H6JJa7iQA5sWUniAw-1) - TOP <br>
 
 
