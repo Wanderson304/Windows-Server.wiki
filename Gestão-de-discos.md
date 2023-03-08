@@ -16,4 +16,5 @@
 
 **Gestão de disco - manutenção**
 
-[Bigorna](http://as-ssd-benchmark.en.softonic.com/) - testa velocidade do disco<br>
+[Bigorna](http://as-ssd-benchmark.en.softonic.com/) - Testa velocidade do disco [Veja outras ferramentas de teste Aqui](https://recoverit.wondershare.com.br/computer-problems/test-hard-drive-speed.html)<br>
+
