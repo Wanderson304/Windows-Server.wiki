@@ -13,3 +13,7 @@
 [Gerenciamento de Disco no Windows Server 2012 Server Core](https://www.douglasqsantos.com.br/doku.php/gerenciamento_de_disco_windows_server_2012_server_core_pt_br) <br>
 [Como estender o volume no Windows Server 2012?](https://pt.partition-magic-server.com/windows-server-2012/how-to-extend-volume.html) <br>
 [Manutenção de disco com chkdsk](https://www.youtube.com/watch?v=aaVFJIDjrX0&list=PLqjSTsK75fSfjLfIziCiT65HUC5LgpLQS&index=26) <br>
+
+**Gestão de disco - manutenção**
+
+[Bigorna](http://as-ssd-benchmark.en.softonic.com/) - testa velocidade do disco<br>
