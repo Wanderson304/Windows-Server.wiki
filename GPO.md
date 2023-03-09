@@ -49,6 +49,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Instalar Software via GPO - Parte 1](https://www.youtube.com/watch?v=9GcbtDqqDlI) <br>
 [Instalar Software via GPO - Parte 2](https://www.youtube.com/watch?v=LYbS7NV_Sy0) <br>
 
+[Windows 2008 Server - Script de Logon - .BAT - Aula 9.1](https://www.youtube.com/watch?v=H6lvbdz5o0w) <br>
 [Scripts logon scripts via GPO](https://www.youtube.com/watch?v=u9o1nmxB4oE) <br>
 [Windows 2012 - Mapear unidade de rede via GPO](https://www.youtube.com/watch?v=h-JE12v4Rok) <br>
 [Windows Server 2012 R2 - Configurando script de logon](https://www.youtube.com/watch?v=iYHBhIJ0GdM) <br>
