@@ -53,3 +53,5 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Scripts logon scripts via GPO](https://www.youtube.com/watch?v=u9o1nmxB4oE) <br>
 [Windows 2012 - Mapear unidade de rede via GPO](https://www.youtube.com/watch?v=h-JE12v4Rok) <br>
 [Windows Server 2012 R2 - Configurando script de logon](https://www.youtube.com/watch?v=iYHBhIJ0GdM) <br>
+
+[How To Allow Users To Install Program Without Admin Password Using Group Policy Windows Server 2019](https://www.youtube.com/watch?v=29AOm3HM6ag) <br>
