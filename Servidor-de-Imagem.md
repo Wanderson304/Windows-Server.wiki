@@ -11,6 +11,8 @@
 3 - [Windows Deployment Services: Build Your Server From Scratch](https://www.udemy.com/course/wds-server/) <br>
 4 - [Implementando o Fog Project na Sua Empresa](https://www.udemy.com/course/implementando-o-fog-project-na-sua-empresa/?fbclid=IwAR2fb7r3Gs1c2u2Lu9JtqIoCbPfEuATK4wryoST0k2EycQ1tpJwGeyuk2E8) <br>
 
+Associado [Gestão de Imagem](https://github.com/Wanderson304/Windows-10/wiki/Gest%C3%A3o-de-Imagem) <br>
+
 **Outros**
 
 [Começar a usar o MDT](https://docs.microsoft.com/pt-br/windows/deployment/deploy-windows-mdt/get-started-with-the-microsoft-deployment-toolkit) <br>
