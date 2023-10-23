@@ -1,7 +1,7 @@
 
 **Servidor de Imagem**
 
-Associado a: [Gestão de Imagem](https://github.com/Wanderson304/Windows-10/wiki/Gest%C3%A3o-de-Imagem) <br>
+Associado a [Gestão de Imagem](https://github.com/Wanderson304/Windows-10/wiki/Gest%C3%A3o-de-Imagem) <br>
 
 **Treinamentos**
 
