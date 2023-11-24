@@ -5,4 +5,10 @@
 [Windows Server 2012 - Agendando e executando o backup do SystemState](https://www.youtube.com/watch?v=XwCf-r6CXVg) <br>
 [CRIANDO UM AGENDAMENTO DE TAREFAS - WINDOWS SERVER 2016](https://billing.adentrocloud.com.br/index.php?rp=/knowledgebase/298/Criando-um-Agendamento-de-Tarefas---Windows-Server-2016.html)
 
+**Erros**
+
+[O operador ou administrador recusou o pedido (0x800710E0)](https://cm-cabeceiras-basto.pt/0x800710e0-operador-recusou-a-solicitacao-corrigir) <br>
+
 **Outros**
+
+[????]() <br>
