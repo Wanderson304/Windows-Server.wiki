@@ -1,6 +1,6 @@
 **Redes**
 
-[Doc Networking documentation](https://docs.microsoft.com/en-us/windows-server/networking/windows-server-supported-networking-scenarios) <br>
+[Doc de de rede](https://learn.microsoft.com/pt-br/windows-server/networking/) <br>
 
 **Treinametos** <br>
 
