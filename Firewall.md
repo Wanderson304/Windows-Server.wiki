@@ -1,5 +1,8 @@
 **Firewall**
 
+[Doc Firewall do Windows](https://learn.microsoft.com/pt-br/windows/security/operating-system-security/network-security/windows-firewall/) <br>
+[Doc Gerenciar o Firewall do Windows com a linha de comando](https://learn.microsoft.com/pt-br/windows/security/operating-system-security/network-security/windows-firewall/configure-with-command-line?tabs=powershell) <br> 
+
 **Treinamentos**
 
 [Windows Defender firewall com segurança avançada](https://docs.microsoft.com/pt-br/windows/security/threat-protection/windows-firewall/windows-firewall-with-advanced-security) <br>
