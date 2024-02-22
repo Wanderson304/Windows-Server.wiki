@@ -1,7 +1,8 @@
 
 **File Server**
 
-[Documentação]() <br>
+[Doc Sistema de Arquivos Distribuídos - Visão geral de Namespaces DFS](https://docs.microsoft.com/pt-br/windows-server/storage/dfs-namespaces/dfs-overview) <br>
+[Doc Sistema de Arquivos Distribuídos - Visão geral sobre a Replicação do DFS](https://docs.microsoft.com/pt-br/windows-server/storage/dfs-replication/dfsr-overview) <br>
 
 **Formação**
 
@@ -11,6 +12,5 @@
 
 **Outros**
 
-[Sistema de Arquivos Distribuídos - Visão geral de Namespaces DFS](https://docs.microsoft.com/pt-br/windows-server/storage/dfs-namespaces/dfs-overview) <br>
-[Sistema de Arquivos Distribuídos - Visão geral sobre a Replicação do DFS](https://docs.microsoft.com/pt-br/windows-server/storage/dfs-replication/dfsr-overview) <br>
+[Windows Server 2012 - File Server Resource Manager (Quotas, File Screens, Relatórios)]() <b>
 
