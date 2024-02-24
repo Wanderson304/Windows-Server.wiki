@@ -12,5 +12,7 @@
 
 **Outros**
 
-[Windows Server 2012 - File Server Resource Manager (Quotas, File Screens, Relatórios)]() <b>
+[Windows Server 2012 - File Server Resource Manager (Quotas, File Screens, Relatórios)](https://www.youtube.com/watch?v=D6v0BBm3aCA&t=748s) <b>
+[Desenhando e Implementando File Server Para Empresas Que Possuem Filias](https://www.youtube.com/watch?v=xNiatRYkaOs) <br>
+[como construir um servidor de arquivos para pequena organização ou pequena empresa](https://www.youtube.com/watch?v=6x4-vNmzuqU) <br>
 
