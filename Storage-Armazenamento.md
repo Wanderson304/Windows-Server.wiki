@@ -14,6 +14,7 @@
 
 **Outros**
 
+[Windows Server 2012 - Instalando e Configurando ISCSI e MPIO](https://www.youtube.com/watch?v=j26NUkJA_V8&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=15) <br>
 [Tecnologia RAID e a sua relação com a segurança de dados](https://www.eveo.com.br/blog/tecnologia-raid/?fbclid=IwAR15364jgbk6th5jDkZl3DNkSrgHq5nT58-dC_Al616V1guMLo6oi53dRtQ) <br>
 [RAID 10 pode auxiliar na Segurança dos Dados](https://dicasdeinfra.com.br/como-o-raid-10-pode-auxiliar-na-seguranca-dos-dados/?utm_source=instagram&utm_medium=post&utm_campaign=) <br>
 
