@@ -6,5 +6,5 @@
 **Auditoria de Acesso**
 
 [Histórico de Login Servidores Windows](https://explainit.com.br/historico-de-login-servidores-windows/) <br>
-[Windows Server 2012 - Criando auditoria de acesso a objetos](https://www.youtube.com/watch?v=7SKm2qJlTVw) <br>
+[Windows Server 2012 - Criando auditoria de acesso a objetos](https://www.youtube.com/watch?v=7SKm2qJlTVw) - [[TOP]]<br>
 [Práticas de auditoria para Windows](https://uniacademy.com.br/praticas-de-auditoria-para-windows-2/?fbclid=IwAR27P2AZqIKONoFm7eesNcO7K1ZXWN2TtDjkz0cN1Zg2x8Skx_nYwvZvbqA) <br>
