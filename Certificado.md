@@ -2,5 +2,9 @@
 
 [Doc Serviços de Certificados do Active Directory](https://learn.microsoft.com/pt-br/windows-server/identity/ad-cs/) <br>
 
+[Instalando e Configurando a Função de Serviço de Certificado do Active Directory](https://www.youtube.com/watch?v=FPGaSaMU6os) <br>
 [Gerar um certificado autoassinado do Gateway de Aplicativo do Azure com uma AC raiz personalizada](https://learn.microsoft.com/pt-br/azure/application-gateway/self-signed-certificates) <br>
 [Criar Certificado Auto Assinado no IIS](https://wilsonsantosnet.medium.com/criar-certificado-auto-assinado-no-iis-7932f6103c42) <br>
+
+[Active Directory Certificate Services AD CS Introdução](https://www.youtube.com/watch?v=fZGc4mM_djo&list=PLQgU5GReI5Hsi_Q5jKEQRHteL1oqQXkjS&index=6) <br>
+[Certificate Authority | Windows Server 2019](https://www.youtube.com/watch?v=fmPDug2Kkdc&list=PLUZTRmXEpBy0VB8ojNFzgmoC1s-_JwZW7) <br>
