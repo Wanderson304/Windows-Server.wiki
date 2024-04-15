@@ -11,7 +11,7 @@ Associado [Azure-App-Server](https://github.com/Wanderson304/Azure-Geral/wiki/9.
 
 **Artigos**
 
- [IIS 6.0 – Instalação, Administração e Configuração](https://www.juliobattisti.com.br/tutoriais/gersonkonnus/iis6001.asp) <br>
+ [IIS 6.0 – Instalação, Administração e Configuração](https://www.juliobattisti.com.br/tutoriais/gersonkonnus/iis6001.asp) - OK<br>
 
 **Outros**
 
