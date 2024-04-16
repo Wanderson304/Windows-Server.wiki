@@ -16,7 +16,10 @@
 [Cinco regras fundamentais para gerenciamento de firewall](https://www.dell.com/learn/br/pt/brbsdt1/sb360/sb-newsletter-3-2012-3) <br>
 [Windows Server 2012 – Firewall com segurança avançada](https://pplware.sapo.pt/tutoriais/windows-server-2012-firewall-com-seguranca-avancada/) <br>
 
-**Comandos**
+[Gerenciar o Firewall do Windows com a linha de comando](https://learn.microsoft.com/pt-br/windows/security/operating-system-security/network-security/windows-firewall/configure-with-command-line?tabs=powershell) <br>
+[Configurar grupos de segurança de rede com o PowerShell](https://learn.microsoft.com/pt-br/azure-stack/hci/manage/use-datacenter-firewall-powershell) <br>
+
+**Comandos PowerShell**
 
 **Comando abrir porta 22 no Widows via powershell:**<br>
 _netsh advfirewall firewall add rule name="Alloow_ssh" protocol=TCP dir=in localport=22 action=allow_
