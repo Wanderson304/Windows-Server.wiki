@@ -1,5 +1,6 @@
 **Segurança**
 
+[Doc Introdução à segurança do Windows](https://learn.microsoft.com/pt-br/windows/security/introduction) <br>
 [Doc de Segurança Windows Server](https://docs.microsoft.com/pt-br/windows-server/security/security-and-assurance) <br>
 
 [Microsoft Security Hardening – Windows Server 2019](https://danieldonda.com/2019/08/19/microsoft-security-hardening-windows-server-2019/) <br>
