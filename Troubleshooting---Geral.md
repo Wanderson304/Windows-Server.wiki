@@ -9,3 +9,7 @@
 
 [PowerShell Aula 4 - Visualizador de Eventos - LOG | Event Viewer](https://www.youtube.com/watch?v=UKHj52O9StY&list=PL35Zp8zig6slB_EaLbwKP57L9weBfICtS&index=4) <br>
 [Visualizador de Logs de Eventos e Encaminhamento de Eventos no Windows 10 e Server 2012](https://www.youtube.com/watch?v=DRygf8XE390) <br>
+[PowerShell Tutorials Event Viewer #1 : Get-EventLog](https://www.youtube.com/watch?v=0V8c4tkAAWE) <br>
+[PowerShell Tutorials Event Viewer #2 : Get-WinEvent (Filter by XML and XPATH)](https://www.youtube.com/watch?v=TJNoAq7of2s) <br>
+[PowerShell Tutorials Event Viewer #3 : Get-WinEvent (Filter by Hashtable)](https://www.youtube.com/watch?v=hIMcQqqtxq4) <br>
+
