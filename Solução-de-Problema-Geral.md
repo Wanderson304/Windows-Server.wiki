@@ -1,1 +1,0 @@
-**Solução de Problema Geral**
