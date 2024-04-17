@@ -6,3 +6,5 @@
 **Log de Eventos**
 
 [Log de Eventos (Log de Eventos)](https://learn.microsoft.com/pt-br/windows/win32/eventlog/event-logging) <br>
+
+[PowerShell Aula 4 - Visualizador de Eventos - LOG | Event Viewer](https://www.youtube.com/watch?v=UKHj52O9StY&list=PL35Zp8zig6slB_EaLbwKP57L9weBfICtS&index=4) <br>
