@@ -32,6 +32,7 @@
 
 **Outros**
 
+[Windows Server 2012 - Pesquisas rápidas no Active Directory de usuários/computadores desabilitados](https://www.youtube.com/watch?v=bvu2HikyMTg&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=31) <br>
 [Windows Server 2012 R2 - SCRIPT DE LOGON](https://www.youtube.com/watch?v=5Fls1sKPZYM) <br>
 [Powershell - Criar uma conta de usuário local](https://techexpert.tips/pt-br/powershell-pt-br/powershell-criar-uma-conta-de-usuario-local/) <br>
 [Criar Pasta Base para os usuários no Windows Server 2012](https://www.youtube.com/watch?v=4jdyfuFQYfg) <br>
