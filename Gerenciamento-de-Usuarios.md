@@ -39,4 +39,5 @@
 [Curso de Redes - Configuração de GPO (Mensagem no Logon) (Windows Server 2012)](https://www.youtube.com/watch?v=DquokU-qGAo) <br>
 [70411 - logon scripts via GPO](https://www.youtube.com/watch?v=u9o1nmxB4oE) <br>
 [Windows Server 2012 R2 - Configurando script de logon](https://www.youtube.com/watch?v=iYHBhIJ0GdM) <br>
-[Restringindo logon de usuário em determinados horários](https://www.youtube.com/watch?v=w8hAqA5CNz4&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=34) <br>
+[Restringindo logon de usuário em determinados horários](https://www.youtube.com/watch?v=w8hAqA5CNz4&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=34) 
+ - [[TOP]]<br>
