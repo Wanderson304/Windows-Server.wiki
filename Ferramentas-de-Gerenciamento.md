@@ -11,6 +11,7 @@
 **_Replicação_**
 
 [Dcdiag.exe]() - Diagnostico de controlador de domínio <br>
+[PsExe](https://www.youtube.com/watch?v=to53Ppdy1Sg&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=44) - [[Comandos Remotos]]<br>
 [Netdiag.exe]() - Diagnostico de rede <br>
 [Repadmin.exe]() - Ultilitário de diagnostico de replicação <br>
 [Ntfrsutil.exe]() - Utilitário de Serviço de replicação de arquivos <br>
