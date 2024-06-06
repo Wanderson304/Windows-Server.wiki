@@ -19,5 +19,5 @@
 [Ntfrsutil.exe]() - Utilitário de Serviço de replicação de arquivos <br>
 [Replmon.exe]() - Monitor de replicação do Active Directory <br>
 [Trobleshooting DNS](https://www.udemy.com/course/gerenciamento-avancado-e-recuperacao-do-active-directory/learn/lecture/13675050#overview) <br>
-[BgInfo v4.32](https://learn.microsoft.com/pt-br/sysinternals/downloads/bginfo) - [[Exibir informações na tela do Server]]<br>
+[BgInfo v4.32](https://learn.microsoft.com/pt-br/sysinternals/downloads/bginfo) - [[Exibir config do server no Desktop]]<br>
 
