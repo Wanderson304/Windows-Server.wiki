@@ -56,3 +56,4 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Windows Server 2012 R2 - Configurando script de logon](https://www.youtube.com/watch?v=iYHBhIJ0GdM) <br>
 [How To Allow Users To Install Program Without Admin Password Using Group Policy Windows Server 2019](https://www.youtube.com/watch?v=29AOm3HM6ag) <br>
 [GPO para bloquear aplicativo (Applocker)](https://www.youtube.com/watch?v=-1WcYKdoNpk&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=10) <br>
+[Configurando GPO para bloquear acesso a dispositivos USB](https://www.youtube.com/watch?v=Y6PsRVRbpXY&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=47) <br>
