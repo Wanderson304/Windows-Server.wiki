@@ -25,6 +25,6 @@
 [Instalar o Windows Server Backup pelo PowerShell no Windows Server 2016](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/36027.instalar-o-windows-server-backup-pelo-powershell-no-windows-server-2016.aspx) <br>
 [10 comandos para backup do Windows Server pela linha de comandos](http://www.bosontreinamentos.com.br/microsoft-windows-server/10-comandos-backup-do-windows-server-pela-linha-de-comandos/) <br>
 [Como receber notificações do Windows Server Backup](https://cooperati.com.br/2017/11/como-receber-notificacoes-do-windows-server-backup/) <br>
-[Recuperando um objeto deletado no Active Directory com o ADRestore](https://www.youtube.com/watch?v=8SIoGf4efUg&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=51) <br>
+[Recuperando um objeto deletado no Active Directory com o ADRestore](https://www.youtube.com/watch?v=8SIoGf4efUg&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=51) - [[Restaurar objeto]] <br>
 
 **Scripts de Backup**
