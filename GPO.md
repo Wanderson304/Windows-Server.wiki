@@ -58,3 +58,4 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [GPO para bloquear aplicativo (Applocker)](https://www.youtube.com/watch?v=-1WcYKdoNpk&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=10) <br>
 [Configurando GPO para bloquear acesso a dispositivos USB](https://www.youtube.com/watch?v=Y6PsRVRbpXY&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=47) <br>
 [Configurar GPO para impedir que usuários desinstalem aplicativos do Windows 8](https://www.youtube.com/watch?v=J7i6Rs72LCo&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=50) <br>
+[Configurando GPO para alterar a imagem da tela de bloqueio do Windows 8](https://www.youtube.com/watch?v=dn92op_4SoE&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=52) <br>
