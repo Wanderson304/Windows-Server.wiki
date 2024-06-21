@@ -10,6 +10,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 
 **_Saía daqui quando secar as GPOS_**
 
+0 - [Windows Server 2016 - Gerenciamento de Politicas de Grupo](https://www.youtube.com/watch?v=WOIfOu7xrmA) <br>
 0 - [Formação de Administrador de Redes Infra/GPO](https://www.youtube.com/watch?v=Dcbuzr1Zcqk&list=PLDwiunGcJY_3Sd3TwsG-qqY6yvxdePQI3) <br>
 0 - [GPO Explained](https://www.youtube.com/playlist?list=PLVCSvvRBAJC1E83D_6kijVH4qL_G273hT) <br>
 1 - [Tudo Sobre GPOs no Windows Server 2008 e 2012](https://www.youtube.com/watch?v=UoxGuk5BDs0) <br>
