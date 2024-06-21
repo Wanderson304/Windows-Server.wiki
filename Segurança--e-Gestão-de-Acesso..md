@@ -11,8 +11,8 @@
 
 **Administração Admin**
 
+[Windows Server | Aula 09 - Delegação de controle e GPO | Cortes do San](https://www.youtube.com/watch?v=ibr6fKrt8Gg) <br>
 [Customizando permissões e acesso de administradores locais](https://www.youtube.com/watch?v=S-vds5o3lec&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=66) <br>
-
 [Recuperar senha de ADM do Windows Server 2012](https://www.youtube.com/watch?v=Hp2rJRdNfg8) <br>
 [Recuperando a senha do Administrador no Windows Server - 2](https://andrepenha.com.br/wp/recuperando-a-senha-do-administrador-no-windows-server/) <br>
 
