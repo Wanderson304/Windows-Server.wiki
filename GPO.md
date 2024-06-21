@@ -4,6 +4,7 @@ Diretiva de grupo. Diretiva de Grupo, ou Group Policy (GPO), é uma funcionalida
 operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambiente de trabalho de contas de usuário e contas de computador.
 
 [Doc GPO](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)) <br>
+[Doc Politicas de grupos](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/group-policy/group-policy-overview)
 
 **Treinamentos**
 
@@ -59,3 +60,4 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Configurando GPO para bloquear acesso a dispositivos USB](https://www.youtube.com/watch?v=Y6PsRVRbpXY&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=47) <br>
 [Configurar GPO para impedir que usuários desinstalem aplicativos do Windows 8](https://www.youtube.com/watch?v=J7i6Rs72LCo&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=50) <br>
 [Configurando GPO para alterar a imagem da tela de bloqueio do Windows 8](https://www.youtube.com/watch?v=dn92op_4SoE&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=52) <br>
+[Desabilitar o botão desligar do Windows Server](https://suporte.skymail.com.br/hc/pt-br/articles/360048698471-Desabilitar-o-bot%C3%A3o-desligar-do-Windows-Server) - [[TOP]]<br>
