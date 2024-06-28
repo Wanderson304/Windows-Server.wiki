@@ -21,6 +21,7 @@ Associado [Azure-App-Server](https://github.com/Wanderson304/Azure-Geral/wiki/9.
  [Publicando externamente um site do IIS 8.5 no Azure](https://iisbrasil.wordpress.com/2015/01/30/publicando-externamente-um-site-do-iis-8-5-no-azure/) <br>
 [Windows Server 2016 - IIS - configurar vários sites #15](https://www.youtube.com/watch?v=FO_8SGljbnc) <br>
 [Multiplos Sites, Mesmo (Servidor IIS) Multiplos IP](https://www.youtube.com/watch?v=pck17BuEQS4) <br>
+[Windows Server 2012 - IIS 8 - Agendando recycle para Application Pool](https://www.youtube.com/watch?v=vaKtm3VNbjM&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=57) - [[lIMPESA AUTOMATICA]]<br>
 
 **Sites e Blogs**
 
