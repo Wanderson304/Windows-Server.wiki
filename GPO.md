@@ -62,4 +62,4 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Configurar GPO para impedir que usuários desinstalem aplicativos do Windows 8](https://www.youtube.com/watch?v=J7i6Rs72LCo&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=50) <br>
 [Configurando GPO para alterar a imagem da tela de bloqueio do Windows 8](https://www.youtube.com/watch?v=dn92op_4SoE&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=52) <br>
 [Desabilitar o botão desligar do Windows Server](https://suporte.skymail.com.br/hc/pt-br/articles/360048698471-Desabilitar-o-bot%C3%A3o-desligar-do-Windows-Server) - [[TOP]]<br>
-[Configurando GPO para bloquear acesso ao UAC](https://www.youtube.com/watch?v=PA_caoa0U10&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=59) <br>
+[Configurando GPO para bloquear acesso ao UAC](https://www.youtube.com/watch?v=PA_caoa0U10&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=59) - [[TOP]]<br>
