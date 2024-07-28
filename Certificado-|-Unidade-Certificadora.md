@@ -1,5 +1,7 @@
 **Certificado | Unidade Certificadora**
 
+Associado a [Certificado SLL - Geral](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Certificados-SSL) <br>
+
 [Doc Serviços de Certificados do Active Directory](https://learn.microsoft.com/pt-br/windows-server/identity/ad-cs/) <br>
 
 [Instalando e Configurando a Função de Serviço de Certificado do Active Directory](https://www.youtube.com/watch?v=FPGaSaMU6os) <br>
