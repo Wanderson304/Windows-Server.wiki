@@ -23,6 +23,7 @@ Associado [Azure-App-Server](https://github.com/Wanderson304/Azure-Geral/wiki/9.
 [Multiplos Sites, Mesmo (Servidor IIS) Multiplos IP](https://www.youtube.com/watch?v=pck17BuEQS4) <br>
 [Windows Server 2012 - IIS 8 - Agendando recycle para Application Pool](https://www.youtube.com/watch?v=vaKtm3VNbjM&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=57) - [[lIMPESA AUTOMATICA]]<br>
 [Adiconar Certificado no IIS](https://www.udemy.com/course/azureinfraestrutura/learn/lecture/44817421#overview) - [[TOP]]<br>
+[Gerar certificado seguro e converter para .pfx - instalando no IIS](https://www.udemy.com/course/azureinfraestrutura/learn/lecture/44830333#overview) - [[TOP]]<br>
 
 **Sites e Blogs**
 
