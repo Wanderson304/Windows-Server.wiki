@@ -4,3 +4,4 @@
 01 - [error "Windows cannot access the specified device, path, or file. You may not have the appropriate permissions to access the item."](https://www.youtube.com/watch?v=2dRUbHTAWBg) <br>
 02 - [Failed to open the Group Policy Object on this computer You Might Not Have The Appropriate Rights](https://www.youtube.com/watch?v=nayN2kpaAbQ) <br>
 03 - [Windows cannot access the specified device, path, or file- Windows Server](https://www.youtube.com/watch?v=8-WFNRVFC_k) <br>
+04 - [The connection was denied because the user account is not authorized for remote login](https://www.youtube.com/watch?v=l7KDVgqhDzY) <br>
