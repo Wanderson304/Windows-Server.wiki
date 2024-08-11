@@ -2,6 +2,7 @@
 
 [Monitoramento Windows Server 2016 Zabbix 4](https://www.youtube.com/watch?v=Ljo66vfyNvw) <br>
 [Como monitorar servidores linux, windows, vmware e xenserver](https://www.youtube.com/watch?v=Ljo66vfyNvw) <br>
+[Gerenciar e monitorar logs de eventos do Windows Server](https://learn.microsoft.com/pt-br/training/modules/manage-monitor-event-logs/?source=recommendations) <br>
 
 [Mais treinamentos](https://github.com/Wanderson304/GSTI-Monitoramento/wiki/4.0-Nagios) <br>
 
