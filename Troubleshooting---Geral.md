@@ -7,6 +7,7 @@
 
 [Log de Eventos (Log de Eventos)](https://learn.microsoft.com/pt-br/windows/win32/eventlog/event-logging) <br>
 [Habilitando o debug do active directory](https://www.youtube.com/watch?v=HCzA7lEinu8&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=45) - [[TOP]] <br>
+[Gerenciar e monitorar logs de eventos do Windows Server](https://learn.microsoft.com/pt-br/training/modules/manage-monitor-event-logs/?source=recommendations) <br>
 
 [PowerShell Aula 4 - Visualizador de Eventos - LOG | Event Viewer](https://www.youtube.com/watch?v=UKHj52O9StY&list=PL35Zp8zig6slB_EaLbwKP57L9weBfICtS&index=4) <br>
 [Visualizador de Logs de Eventos e Encaminhamento de Eventos no Windows 10 e Server 2012](https://www.youtube.com/watch?v=DRygf8XE390) <br>
