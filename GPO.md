@@ -65,3 +65,4 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Desabilitar o botão desligar do Windows Server](https://suporte.skymail.com.br/hc/pt-br/articles/360048698471-Desabilitar-o-bot%C3%A3o-desligar-do-Windows-Server) - [[TOP]]<br>
 [Configurando GPO para bloquear acesso ao UAC](https://www.youtube.com/watch?v=PA_caoa0U10&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=59) - [[TOP]]<br>
 [Criando GPO para bloquear o gerenciador de tarefas (task manager)](https://www.youtube.com/watch?v=jA1A6UCMdco&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=60) <br>
+[Como descobrir quais GPOs estão sendo aplicadas a uma conta de usuário/computador](https://wellingtonagapto.com.br/como-descobrir-quais-gpos-estao-sendo-aplicadas-a-uma-conta-de-usuario-computador/) - [[TOP]] <br>
