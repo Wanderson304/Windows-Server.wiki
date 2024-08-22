@@ -1,5 +1,6 @@
 **Segurança**
 
+[Doc de identidade e acesso](https://learn.microsoft.com/pt-br/windows-server/identity/identity-and-access) <br>
 [Doc Introdução à segurança do Windows](https://learn.microsoft.com/pt-br/windows/security/introduction) <br>
 [Doc de Segurança Windows Server](https://docs.microsoft.com/pt-br/windows-server/security/security-and-assurance) <br>
 
