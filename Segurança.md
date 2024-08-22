@@ -23,4 +23,5 @@
 
 **Outros**
 
+[Windows LAPS](https://learn.microsoft.com/pt-br/windows-server/identity/laps/laps-overview) <br>
 [AppLocker](https://docs.microsoft.com/pt-br/windows/security/threat-protection/windows-defender-application-control/applocker/applocker-policies-deployment-guide) <br>
