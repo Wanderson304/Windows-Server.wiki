@@ -26,7 +26,7 @@ Comando para mapear pasta <br>
 
 [Criar Pasta Base para os usuários no Windows Server 2012](https://www.youtube.com/watch?v=4jdyfuFQYfg&list=PLucm8g_ezqNrU2KEuQNjZn1jA5tZyBnBc&index=13) <br>
 [Criar pasta base](http://www.bosontreinamentos.com.br/microsoft-windows-server/criar-pasta-base-para-os-usuarios-no-windows-server-2012/) <br>
-[Pasta Base com Segurança ](http://professorramos.com/index.php/administrando-windows-server-2016-pasta-base-com-seguranca/) <br>
+[Pasta Base com Segurança ](http://professorramos.com/index.php/administrando-windows-server-2016-pasta-base-com-seguranca/) - [[TOP]] <br>
 
 **Comandos**
 
