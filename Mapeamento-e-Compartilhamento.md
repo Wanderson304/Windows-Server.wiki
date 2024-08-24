@@ -20,6 +20,7 @@ Comando para mapear pasta <br>
 2 - [Mapear Unidade De Rede Com Drive Maps](https://www.youtube.com/watch?v=MMrfRpv-AZI&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=18) <br>
 3 - [Política de Grupo para Mapear Unidade de Rede](https://techexpert.tips/pt-br/windows-pt-br/politica-de-grupo-para-mapear-unidade-de-rede/) <br>
 4 - [Adicionar uniodade via script de logon para usuários no Windows Server 2008](https://danieldonda.com/2010/08/31/como-adicionar-um-script-de-logon-para-usuarios-no-windows-server-2008/) <br>
+
 **Pasta base**
 
 [Criar pasta base](http://www.bosontreinamentos.com.br/microsoft-windows-server/criar-pasta-base-para-os-usuarios-no-windows-server-2012/) <br>
