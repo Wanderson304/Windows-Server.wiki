@@ -9,6 +9,7 @@
 [Gerenciar serviços do Windows](https://docs.microsoft.com/pt-br/windows-server/administration/windows-commands/sc-config) <br>
 [repadm](https://docs.microsoft.com/pt-br/troubleshoot/windows-server/identity/replications-fail-with-error-5) - Checar replicação de AD<br>
 [DISM](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/dism-image-management-command-line-options-s14) - Gerenciamento em linha de comando<br>
+[Gerenciamento Windows Server com MMC](https://www.youtube.com/watch?v=xr9qciVDbPE&list=PLucm8g_ezqNrU2KEuQNjZn1jA5tZyBnBc&index=21) - [[TOP]]<br>
 
 **_Replicação_**
 
