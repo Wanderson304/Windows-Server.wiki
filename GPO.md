@@ -5,6 +5,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 
 [Doc GPO](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)) <br>
 [Doc Politicas de grupos](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/group-policy/group-policy-overview)
+[Coleção de GPO Prontas](https://techexpert.tips/pt-br/windows-pt-br/gpo-desconecte-a-sessao-de-desktop-remota-apos-a-inatividade/) - [[TOP]]<br>
 
 **Treinamentos**
 
@@ -37,7 +38,6 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 
 **Outros**
 
-[Coleção de GPO Prontas](https://techexpert.tips/pt-br/windows-pt-br/gpo-desconecte-a-sessao-de-desktop-remota-apos-a-inatividade/)  **TOP**<br>
 [Conheça as GPOs que não podem faltar em seu ambiente](https://dicasdeinfra.com.br/conheca-as-gpos-que-nao-podem-faltar-em-seu-ambiente/)<br>
 [Windows Server 2012: Como criar políticas de grupo?](https://pplware.sapo.pt/microsoft/windows/windows-server-2012-como-criar-politicas-de-grupo/#:~:text=Para%20criar%20uma%20politica%20basta,%C3%A0%20pol%C3%ADtica%20a%20ser%20criada.) <br>
 [Criando atalhos no Desktop via GPO](https://thaleskuvabata.wordpress.com/2012/10/15/criando-atalhos-no-desktop-via-gpo/) <br>
