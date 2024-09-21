@@ -68,3 +68,5 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Como descobrir quais GPOs estão sendo aplicadas a uma conta de usuário/computador](https://wellingtonagapto.com.br/como-descobrir-quais-gpos-estao-sendo-aplicadas-a-uma-conta-de-usuario-computador/) - [[TOP]] <br>
 [Configurar papel de parede nos computadores do domínio](https://www.youtube.com/watch?v=6y28l1dxU64) - [[TOP]]<br>
 [Configuração do Bloqueador de Aplicativos com AppLoker - GPO](https://techexpert.tips/pt-br/windows-pt-br/configuracao-do-bloqueador-de-aplicativos-da-diretiva-de-grupo/) <br>
+[Server 2019 – Bloqueio de software por GPO](https://www.youtube.com/watch?v=VdKlZrUAfJw) - [[TOP]]<br>
+[Tutorial GPO – Bloqueando um aplicativo](https://techexpert.tips/pt-br/windows-pt-br/gpo-bloqueando-uma-aplicacao/) <br>
