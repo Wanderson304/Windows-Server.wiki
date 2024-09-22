@@ -21,6 +21,7 @@ Comando para mapear pasta <br>
 3 - [Política de Grupo para Mapear Unidade de Rede](https://techexpert.tips/pt-br/windows-pt-br/politica-de-grupo-para-mapear-unidade-de-rede/) <br>
 4 - [Adicionar uniodade via script de logon para usuários no Windows Server 2008](https://danieldonda.com/2010/08/31/como-adicionar-um-script-de-logon-para-usuarios-no-windows-server-2008/) <br>
 5 - [Redirecionamento de Pastas via GPO no Windows Server 2012](https://www.youtube.com/watch?v=PMT6KJmW8hc&list=PLucm8g_ezqNrU2KEuQNjZn1jA5tZyBnBc&index=12) - [[TOP]] <br>
+6 - [Mapeando diretórios de rede via script de logon .bat](https://www.youtube.com/watch?v=QFqhWIprlAY) <br>
 
 **Comandos**
 
