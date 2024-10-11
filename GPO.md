@@ -70,3 +70,4 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Configuração do Bloqueador de Aplicativos com AppLoker - GPO](https://techexpert.tips/pt-br/windows-pt-br/configuracao-do-bloqueador-de-aplicativos-da-diretiva-de-grupo/) <br>
 [Server 2019 – Bloqueio de software por GPO](https://www.youtube.com/watch?v=VdKlZrUAfJw) - [[TOP]]<br>
 [Tutorial GPO – Bloqueando um aplicativo](https://techexpert.tips/pt-br/windows-pt-br/gpo-bloqueando-uma-aplicacao/) <br>
+[Aplicando uma gpo de papel de parede padrão na rede com Windows Server 2022](https://www.youtube.com/watch?v=0z4uEEV3-2U) - [[TOP]]<br>
