@@ -12,8 +12,8 @@
 **Treinamentos**
 
 [Backup Windows Server](https://www.youtube.com/watch?v=hwXZ7TtV1tU) - OK<br>
-[Backup e Recuperação de Arquivos e Pastas no Windows Server 2012](https://www.youtube.com/watch?v=RHBLVhgH-5g) - ...  <br>
-[Windows Server 2012 - Backup e Restore com o Windows Server Backup](https://www.youtube.com/watch?v=LQiH12y6Cjc) <br>
+[Backup e Recuperação de Arquivos e Pastas no Windows Server 2012](https://www.youtube.com/watch?v=RHBLVhgH-5g) - OK<br>
+[Windows Server 2012 - Backup e Restore com o Windows Server Backup](https://www.youtube.com/watch?v=LQiH12y6Cjc) - ... <br>
 [Windows Server Backup](https://www.wenzcursos.com.br/courses/windows-server-backup) <br>
 [Active Directory - Backup e Restauração](https://www.udemy.com/course/active-directory-backup-e-restauracao/) <br>
 [COMO FAZER O BACKUP DO DHCP](https://www.youtube.com/watch?v=sRWkg8IBPUc&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=25) <br>
