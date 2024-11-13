@@ -10,6 +10,7 @@
 
 4.1 [Vídeo 032 - Windows Server e Active Directory - Curso Grátis - Permissões NTFS e Compartilhamento](https://www.youtube.com/watch?v=5KW6RNt_RCo&list=PLqjSTsK75fSfjLfIziCiT65HUC5LgpLQS&index=33) <br>
 4.2 [Vídeo 033 - Windows Server e AD - Curso Grátis - Permissões NTFS e de Compartilhamento - Parte 2](https://www.youtube.com/watch?v=Y6GW6LVv5bA&list=PLqjSTsK75fSfjLfIziCiT65HUC5LgpLQS&index=34) <br>
+4.2 - [ Compartilhamento de Rede, Permissões e Políticas de Grupo](https://www.youtube.com/watch?v=urfj_x62KLE&list=PLFajyb7NamFBVdBkYsdaaEMYqjLFxR70x&index=6) <br>
 
 **Mapeamento de Unidades** 
 
