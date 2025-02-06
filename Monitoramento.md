@@ -10,3 +10,5 @@
 
 [Syskit](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/37499.monitorando-windows-servers-usuarios-e-aplicacoes-com-syskit.aspx) <br>
 [Windows Server 2012 - Configurando Data Collector Set](https://www.youtube.com/watch?v=22-Q7NKeCCc&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=8) <br>
+
+[Como monitorar serviços do Windows via PowerShell e alertar se ele estiver inativo/ativo!](https://www.websentra.com/monitor-windows-services-via-powershell/#:~:text=You%20can%20use%20PowerShell%20to,services%20on%20a%20remote%20computer.) <br>
