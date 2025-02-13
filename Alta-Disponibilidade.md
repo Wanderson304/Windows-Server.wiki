@@ -16,3 +16,4 @@
 [Transferindo funções de FSMO do Active Directory](https://www.youtube.com/watch?v=vlWBf4oRKmo) - [[TOP]] <br>
 [How to Transfer FSMO Roles](https://blog.netwrix.com/transfer-fsmo-roles/) - [[TOP]] <br>
 [Segundo Servidor AD Redundante](https://www.youtube.com/watch?v=iGdn3Zcao-Y&list=PLFajyb7NamFBVdBkYsdaaEMYqjLFxR70x&index=6) - [[TOP]]
+[Como forçar a replicação entre Controladores de Domínio usando Linha de Comando](https://www.linkedin.com/pulse/como-for%C3%A7ar-replica%C3%A7%C3%A3o-entre-controladores-de-dom%C3%ADnio-ag%C3%A1pto-asctf/?trackingId=wz3bzO%2ByL6qNE4gOT4PIvQ%3D%3D) - [[TOP]]<br> 
