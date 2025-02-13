@@ -47,4 +47,4 @@
 [Windows Server 2012 R2 - Configurando script de logon](https://www.youtube.com/watch?v=iYHBhIJ0GdM) <br>
 [Restringindo logon de usuário em determinados horários](https://www.youtube.com/watch?v=w8hAqA5CNz4&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=34) - [[TOP]]<br>
 [Desabilitar o usuário administrador no Windows](https://docs.rackspace.com/docs/disable-the-administrator-user-in-windows) - [[TOP]]
-Entendendo e configurando perfil móvel](https://www.youtube.com/watch?v=8ANg0zvKelM&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=73) <br>
+[Entendendo e configurando perfil móvel](https://www.youtube.com/watch?v=8ANg0zvKelM&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=73)- [[TOP]] <br>
