@@ -5,3 +5,4 @@
 02 - [Failed to open the Group Policy Object on this computer You Might Not Have The Appropriate Rights](https://www.youtube.com/watch?v=nayN2kpaAbQ) <br>
 03 - [Windows cannot access the specified device, path, or file- Windows Server](https://www.youtube.com/watch?v=8-WFNRVFC_k) <br>
 04 - [The connection was denied because the user account is not authorized for remote login](https://www.youtube.com/watch?v=l7KDVgqhDzY) <br>
+05 - [Falha na relação de confiança entre esta estação de trabalho e o domínio primário](https://petri.com/trust-relationship-between-this-workstation-and-the-primary-domain-failed-error/)- [[TOP]] <br>
