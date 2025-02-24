@@ -11,6 +11,7 @@
 [Teste de Invasão em Servidores Windows](https://www.youtube.com/watch?v=8V3m2oiEPjI&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=34) <br>
 
 **Hardening**
+
 [Active Directory Exploitation Cheat Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) - [[Ferramenta TOP de testes de segurança]]<br>
 [ADCheck](https://github.com/CobblePot59/ADcheck) - [[Ferramenta TOP de testes de segurança]]<br>
 
