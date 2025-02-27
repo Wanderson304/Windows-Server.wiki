@@ -12,6 +12,7 @@
 
 **Configuração e Solução de Problemas**
 
+[Windows Server 2012 R2 - Como configurar vários endereços IP em uma interface de rede](https://www.youtube.com/watch?v=hko6myUlC6A&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=78) <br>
 [Sete comandos para realizar troubleshooting de redes](https://thiagoti.wordpress.com/2013/07/16/sete-comandos-para-realizar-troubleshooting-de-redes/) <br>
 [Visão geral do serviço e requisitos de porta de rede do Windows](https://docs.microsoft.com/pt-br/troubleshoot/windows-server/networking/service-overview-and-network-port-requirements) <br>
 [Entendendo o comando ARP e limpando o cache](https://www.youtube.com/watch?v=5L86T4FZvgA&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=55) <br>
