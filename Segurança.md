@@ -29,3 +29,4 @@
 
 [Windows LAPS](https://learn.microsoft.com/pt-br/windows-server/identity/laps/laps-overview) <br>
 [AppLocker](https://docs.microsoft.com/pt-br/windows/security/threat-protection/windows-defender-application-control/applocker/applocker-policies-deployment-guide) <br>
+[Como Proteger a Autenticação LDAP no Active Directory e Evitar a Exposição de Credenciais (porta 389 -> 636)](https://www.eduardopopovici.com/2025/03/como-proteger-autenticacao-ldap-no.html?fbclid=IwY2xjawI7AtdleHRuA2FlbQIxMQABHV207SkvJ8vENMFuORylWulPf8eoA8q4GM5ESbZQcP1yhagdlHGUArnQ5A_aem_IWf1BPRKsfp5EvLMXWpl1g) <br>
