@@ -4,7 +4,7 @@
 [Como verificar se os controladores de domínio estão sincronizados entre si?](https://www.manageengine.com/br/active-directory-audit/kb/how-to/how-to-check-if-domain-controllers-are-in-sync-with-each-other.html) - [[TOP]]<br>
 [Forçar Sincronização do Microsoft AD Com Todos os Sites Remotos](https://infraeti.wordpress.com/2011/05/18/forcar-sincronizacao-do-microsoft-ad-com-todos-os-sites-remotos/) <br>
 
-**Treinamentos**
+**Replicação**
 
 [Windows Server 2012 R2 - Configurando controlador de domínio secundário e validando replicação](https://www.youtube.com/watch?v=qdHE0q7-x2g&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=79) <br>
 [Alta Disponibilidade Windows Server 2009](https://www.udemy.com/course/windows-server-2019-alta-disponibilidade-modulo-completo/) <br>
