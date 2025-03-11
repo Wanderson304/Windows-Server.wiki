@@ -9,6 +9,8 @@ Associado [Azure-App-Server](https://github.com/Wanderson304/Azure-Geral/wiki/9.
 1 - [Windows Server 2012 Servidor FTP e páginas Web + 2 Cursos](https://www.udemy.com/course/windows-server-2012-servidor-ftp-e-de-paginas-web/) <br>
 2 - [IIS Web Server Free Course](https://www.udemy.com/course/iis-web-server-free-course/) <br>
 3 - [Web Server IIS Mastery Course](https://www.udemy.com/course/mastering-web-server-iis-85-from-scratch/) <br>
+4 - [Web Server IIS; Configurar um site no IIS e configurar o DNS](https://www.youtube.com/watch?v=YctpNkdwvkY) <br>
+5 - []() <br>
 
 **Artigos**
 
