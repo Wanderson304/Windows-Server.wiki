@@ -6,8 +6,10 @@
 
 **Replicação**
 
+[Configurando controlador de domínio secundário e validando replicação](https://www.youtube.com/watch?v=qdHE0q7-x2g&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=79) <br>
 [Windows Server 2012 R2 - Configurando controlador de domínio secundário e validando replicação](https://www.youtube.com/watch?v=qdHE0q7-x2g&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=79) <br>
-[Alta Disponibilidade Windows Server 2009](https://www.udemy.com/course/windows-server-2019-alta-disponibilidade-modulo-completo/) <br>
+
+[Alta Disponibilidade Windows Server 2019](https://www.udemy.com/course/windows-server-2019-alta-disponibilidade-modulo-completo/) <br>
 [Replicação de Sites do Active Directory no Windows Server 2012R2](https://www.youtube.com/watch?v=dYvB405XUXg) <br>
 [Implantando replicação do AD e dando prosseguimento nas boas praticas.](https://www.youtube.com/watch?v=raTNt6Q8GGM) <br>
 
