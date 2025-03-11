@@ -18,8 +18,10 @@
 [Perfil Mandatório](https://www.youtube.com/watch?v=iKh1cMbRgPQ) <br>
 [Perfil Temporário](https://www.youtube.com/watch?v=1-6uOYqps0A) <br>
 
-[**Como implantar Perfis de Usuários Móveis**](https://docs.microsoft.com/pt-br/windows-server/storage/folder-redirection/deploy-roaming-user-profiles) <br>
+
+[Como implantar Perfis de Usuários Móveis](https://docs.microsoft.com/pt-br/windows-server/storage/folder-redirection/deploy-roaming-user-profiles) <br>
 [Windows Server 2012 R2 - Entendendo e configurando perfil móvel](https://learn.microsoft.com/pt-br/training/modules/azure-well-architected-security/2-plan-your-security-readiness) <br>
+[Como implantar Perfis de madatório](https://www.youtube.com/watch?v=iKh1cMbRgPQ&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=80) - [[TOP]] <br>
 
 **Auditória de usuários** <br>
 
