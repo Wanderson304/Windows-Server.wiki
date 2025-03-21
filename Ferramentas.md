@@ -4,3 +4,4 @@
 [Ferramentas de linha de comando do AD](http://www.linhadecodigo.com.br/artigo/2793/usando-linhas-de-comando-para-gerenciar-objetos-no-active-directory.aspx) <br>
 [**Sysinternals - Ultilitário de sistema Interno**](https://docs.microsoft.com/en-us/sysinternals/) - [[ MUito TOP para gerênciar o sistema]] <br>
 [As BuiltReport AD](https://github.com/AsBuiltReport) - [[Diagnostico do Windows AD]]
+[Healtch Check Report - Domain Controllers](https://www.linkedin.com/pulse/healtch-check-report-domain-controllers-wagner-pereira-yrfif/?trackingId=hiJCMAUYR3iz%2FU7AB3Qcwg%3D%3D) <br>
