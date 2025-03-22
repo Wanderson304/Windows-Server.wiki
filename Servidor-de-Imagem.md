@@ -15,6 +15,8 @@ Associado a [Gestão de Imagem](https://github.com/Wanderson304/Windows-10/wiki/
 
 **Outros**
 
+
+[Criando WinPE com imagem-.wim personalizada](https://github.com/lucasldantas/Criando-WinPE-com-imagem-.wim-personalizada) - [[TOP]]<br>
 [Começar a usar o MDT](https://docs.microsoft.com/pt-br/windows/deployment/deploy-windows-mdt/get-started-with-the-microsoft-deployment-toolkit) <br>
 [Criar uma imagem de referência do Windows 10](https://docs.microsoft.com/pt-br/windows/deployment/deploy-windows-mdt/create-a-windows-10-reference-image) <br>
 [Criando uma imagem personalizada Windows para Servidor WDS](https://dataunique.com.br/blog/criando-uma-imagem-personalizada-windows-para-servidor-wds/) <br>
