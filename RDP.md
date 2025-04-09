@@ -7,6 +7,7 @@
 
 **Outros**
 
+[Como habilitar conexão remota  de outro computador no windows server 2019](https://www.youtube.com/watch?v=a_zTvxREkf8) - [[TOP]] <br>
 [Ferramenta Gerenciador de Conexão de Área de Trabalho Remota v2.93](https://learn.microsoft.com/pt-br/sysinternals/downloads/rdcman) <br>
 [Controle gratuito de todos os computadores da sua rede](https://www.youtube.com/watch?v=P9IosAxdNjE) <br>
 [Como resolver o erro de autenticação da área de trabalho remota RDP (Atualizações de CredSSP)](https://www.youtube.com/watch?v=xmrNso4qzWA) <br>
