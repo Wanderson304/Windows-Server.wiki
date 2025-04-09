@@ -12,6 +12,8 @@
 [Windows Server - Criando RAID 0 e 1 + 02 Cursos Brindes](https://www.udemy.com/course/windows-server-raid-0-e-1/) <br>
 [Especialista em virtualização e servidores de arquivos](https://www.udemy.com/course/especialista-em-virtualizacao-e-servidores-de-arquivos/?referralCode=717695CBF779FD8936B0) <br>
 
+Volte para formação [Windows Server](https://github.com/Wanderson304/Windows-Server/wiki/0.0-Treinamentos) <br>
+
 **Outros**
 
 [Windows Server 2012 - Instalando e Configurando ISCSI e MPIO](https://www.youtube.com/watch?v=j26NUkJA_V8&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=15) <br>
