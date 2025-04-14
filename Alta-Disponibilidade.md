@@ -3,6 +3,7 @@
 [Doc replicação do Active Directory](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/active-directory/troubleshoot-adreplication-guidance) <br>
 [Como verificar se os controladores de domínio estão sincronizados entre si?](https://www.manageengine.com/br/active-directory-audit/kb/how-to/how-to-check-if-domain-controllers-are-in-sync-with-each-other.html) - [[TOP]]<br>
 [Forçar Sincronização do Microsoft AD Com Todos os Sites Remotos](https://infraeti.wordpress.com/2011/05/18/forcar-sincronizacao-do-microsoft-ad-com-todos-os-sites-remotos/) <br>
+[Treinamento Especialista em Alta Disponibilidade Windows Server](https://loja.diogomolina.com.br/loja/produto/treinamento-especialista-em-alta-disponibilidade-windows-server/) <br>
 
 **Replicação**
 
