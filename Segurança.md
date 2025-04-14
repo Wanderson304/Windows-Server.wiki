@@ -9,6 +9,7 @@
 [Hardening em ambiente Windows Server](https://www.bernardes.com.br/cursos/hardening/) <br>
 [Windows Privilege Escalation for Beginners](https://www.udemy.com/course/windows-privilege-escalation-for-beginners/) <br>
 [Teste de Invasão em Servidores Windows](https://www.youtube.com/watch?v=8V3m2oiEPjI&list=PLqqURrRfu3QeiVfjUIA-GgKcaYjhbi3fT&index=34) <br>
+[Workshop: Segurança no Windows Server 2022](https://loja.diogomolina.com.br/loja/produto/workshop-seguranca-no-windows-server-2022/) <br>
 
 **Hardening**
 
