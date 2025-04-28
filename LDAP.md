@@ -4,5 +4,7 @@
 [LDAPS PARTE 1 - DEMONSTRANDO VULNERABILIDADE LDAP NÃO SEGURO!](https://www.youtube.com/watch?v=ifWw5q2YFmQ) <br>
 [LDAPS PARTE 2 - CONFIGURANDO WINDOWS SERVER COMO CA AUTHORITY - ADCS](https://www.youtube.com/watch?v=FzGj0QMuXrw) <br>
 [LDAPS PARTE 3 - CONFIGURAÇÃO NO FORTIGATE - TROCANDO SENHA VIA VPN SSL COM LDAPS!](https://www.youtube.com/watch?v=PjmQZhzNhG8&list=PLkEWllBrbuspUK43JhMRUt_0bEYgBk0HP&index=10) <br>
+[Fortigate e LDAPS: Garantindo a Segurança na Integração com Windows AD](https://www.youtube.com/watch?v=oxyhHt6tDoc) <br>
+
 
 
