@@ -1,9 +1,8 @@
 **LDAP**
 
 [LDAP e LDAPS no Windows, o que preciso saber?](https://www.linkedin.com/pulse/ldap-e-ldaps-windows-o-que-preciso-saber-leandro-antunes/?originalSubdomain=pt) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[LDAPS PARTE 1 - DEMONSTRANDO VULNERABILIDADE LDAP NÃO SEGURO!](https://www.youtube.com/watch?v=ifWw5q2YFmQ) <br>
+[LDAPS PARTE 2 - CONFIGURANDO WINDOWS SERVER COMO CA AUTHORITY - ADCS](https://www.youtube.com/watch?v=FzGj0QMuXrw) <br>
+[LDAPS PARTE 3 - CONFIGURAÇÃO NO FORTIGATE - TROCANDO SENHA VIA VPN SSL COM LDAPS!](https://www.youtube.com/watch?v=PjmQZhzNhG8&list=PLkEWllBrbuspUK43JhMRUt_0bEYgBk0HP&index=10) <br>
+
 
