@@ -66,9 +66,9 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Configurando GPO para bloquear acesso ao UAC](https://www.youtube.com/watch?v=PA_caoa0U10&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=59) - [[TOP]]<br>
 [Criando GPO para bloquear o gerenciador de tarefas (task manager)](https://www.youtube.com/watch?v=jA1A6UCMdco&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=60) <br>
 [Como descobrir quais GPOs estão sendo aplicadas a uma conta de usuário/computador](https://wellingtonagapto.com.br/como-descobrir-quais-gpos-estao-sendo-aplicadas-a-uma-conta-de-usuario-computador/) - [[TOP]] <br>
-[Configurar papel de parede nos computadores do domínio](https://www.youtube.com/watch?v=6y28l1dxU64) - [[TOP]]<br>
 [Configuração do Bloqueador de Aplicativos com AppLoker - GPO](https://techexpert.tips/pt-br/windows-pt-br/configuracao-do-bloqueador-de-aplicativos-da-diretiva-de-grupo/) <br>
 [Server 2019 – Bloqueio de software por GPO](https://www.youtube.com/watch?v=VdKlZrUAfJw) - [[TOP]]<br>
 [Tutorial GPO – Bloqueando um aplicativo](https://techexpert.tips/pt-br/windows-pt-br/gpo-bloqueando-uma-aplicacao/) <br>
 [Instalação do Papel de Parede na GPO do Windows Server 2012](https://www.youtube.com/watch?v=jfv5TRJVDDE) <br>
 [Aplicando uma gpo de papel de parede padrão na rede com Windows Server 2022](https://www.youtube.com/watch?v=0z4uEEV3-2U) - [[TOP]]<br>
+[Configurar papel de parede nos computadores do domínio](https://www.youtube.com/watch?v=6y28l1dxU64) - [[TOP]] (Corrige quando papel fica sumindo) <br>
