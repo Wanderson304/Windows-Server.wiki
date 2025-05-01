@@ -8,6 +8,7 @@
 
 **Outros**
 
+[GPO - MAPEAMENTO DE IMPRESSORAS](https://www.youtube.com/watch?v=DqGKL21cias) <br>
 [Administrando a impressora através do navegador](https://www.juliobattisti.com.br/artigos/w3kcc/capitulo12/04.asp#:~:text=Para%20criar%20um%20pool%20de,o%20bot%C3%A3o%20Add%20Port...) <br>
 [Prioridade de Impressão](https://www.youtube.com/watch?v=lvWjbMIZWYg) <br>
 [Pool de impressão](https://www.youtube.com/watch?v=lvWjbMIZWYg) <br>
