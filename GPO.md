@@ -72,3 +72,4 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Instalação do Papel de Parede na GPO do Windows Server 2012](https://www.youtube.com/watch?v=jfv5TRJVDDE) <br>
 [Aplicando uma gpo de papel de parede padrão na rede com Windows Server 2022](https://www.youtube.com/watch?v=0z4uEEV3-2U) - [[TOP]]<br>
 [Configurar papel de parede nos computadores do domínio](https://www.youtube.com/watch?v=6y28l1dxU64) - [[TOP]] (Corrige quando papel fica sumindo) <br>
+[GPO Para Bloquear Sites](https://www.youtube.com/watch?v=wq8AHXT461E) - [[TOP]] <br>
