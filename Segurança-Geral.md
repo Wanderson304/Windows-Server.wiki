@@ -7,3 +7,4 @@
 4 - [Verificando e alterando a politica de senha padrão do dominio](https://www.youtube.com/watch?v=TCaGoZzFEI8&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=35) <br>
 5 - [Criando uma politica de senha refinada (Fine Grained Password Policy)](https://www.youtube.com/watch?v=x39ZqNmXanE&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=36) <br>
 5 - [Impedir que usuários comuns adicionem máquinas no domínio](https://www.youtube.com/watch?v=VKcKXwyTl-0&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=48) - [[TOP]]<br>
+6 - [GPO Para Bloquear Sites](https://www.youtube.com/watch?v=wq8AHXT461E) <br>
