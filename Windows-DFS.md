@@ -2,6 +2,8 @@
 
 [Doc ]() <br>
 
+Associado a [File Server](https://github.com/Wanderson304/Windows-Server/wiki/File-Server) <br>
+
 **Formação**
 
 [Windows Server 2016 - How to Install and Configure DFS Namespaces Full Step by Step](https://www.youtube.com/watch?v=88U983Pmtms) <br>
