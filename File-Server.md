@@ -4,6 +4,8 @@
 [Doc Sistema de Arquivos Distribuídos - Visão geral de Namespaces DFS](https://docs.microsoft.com/pt-br/windows-server/storage/dfs-namespaces/dfs-overview) <br>
 [Doc Sistema de Arquivos Distribuídos - Visão geral sobre a Replicação do DFS](https://docs.microsoft.com/pt-br/windows-server/storage/dfs-replication/dfsr-overview) <br>
 
+Associado a [DFS](https://github.com/Wanderson304/Windows-Server/wiki/Windows-DFS) <br>
+
 **Formação**
 
 0 - [Formação de Adm. Redes Infra/File Server](https://www.youtube.com/watch?v=6RpDcIOZ_QI&list=PLDwiunGcJY_1w5WmeKI1PcVqnxhpWdyrt) <br>
