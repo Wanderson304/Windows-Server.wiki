@@ -8,6 +8,7 @@
 [Setting up DFS in Windows Server 2012 R2 with Replication](https://www.youtube.com/watch?v=nJiw-Ee5akk) <br>
 [Fix or Force DFS Replication (Sysvol) / Forçar ou Corrigir Replicação de DFSR](https://www.youtube.com/watch?v=qVqzJr7LHPk) <br>
 [How to configure DFS server on Server 2016](https://www.youtube.com/watch?v=pKEDyuGKrzw) <br>
+[Cenários Para Utilização do File Server tradicional e Cenários Para Utilização do DFS Namespace](https://www.youtube.com/watch?v=nWOqcpGRslg) <br>
 
 **Outros**
 
