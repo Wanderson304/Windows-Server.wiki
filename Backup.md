@@ -18,6 +18,7 @@
 [Active Directory - Backup e Restauração](https://www.udemy.com/course/active-directory-backup-e-restauracao/) <br>
 [COMO FAZER O BACKUP DO DHCP](https://www.youtube.com/watch?v=sRWkg8IBPUc&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=25) <br>
 [Backup Restore do Windows Server e Backup Restore do Active Directory](https://juliobattisti.com.br/loja/sdetalhecurso.asp?CodigoLivro=CONL000483&fbclid=IwAR3yCYsLCM1MNikVlETpJWMZVs5rECprympewYWV6dXMg3Tk2Ka3dewDBwg) <br>
+[BACKUP MODERNO COM AZURE - PROTEJA, AUTOMATIZE E SUBA O NÍVEL DA SUA EMPRESA](https://pay.kiwify.com.br/nRaJaDe?mcp_token=eyJwaWQiOjUwMTc5MDM2NzAxODg3OSwic2lkIjoxNjkzODY2MTU1LCJheCI6IjljMzA5Nzk2MDA3YTllYzE4OTY3NjFjNWE4N2M1ZWQ4IiwidHMiOjE3NDYyMzcxMTEsImV4cCI6MTc0ODY1NjMxMX0.dOzXZptVmAp9m2_3acP-m5fnPt1TpgKjw6R3y0DcDJU) <br>
 
 Volte para formação [Gestão de Backup](https://github.com/Wanderson304/GSI-Gestao-de-Backup/wiki/1.0-Treinamentos) <br>
 
