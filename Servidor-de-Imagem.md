@@ -30,7 +30,6 @@ Associado a [Gestão de Imagem](https://github.com/Wanderson304/Windows-10/wiki/
 [**Assistente de Dell imagem**](https://www.dell.com/support/kbdoc/pt-br/000131217/dell-imageassist) <br>
 [**Assistente de Dell imagem -  Tutorial**](https://www.youtube.com/watch?v=yHfvXsg2cCY&list=PLe5xhhyFjDPd2w2BaVZnWwKhM6ohfzgYB) <br>
 
-
 **MDT e Windows ADK**
 
 [[Obs:]] usado para implantar imagens
@@ -38,6 +37,8 @@ Associado a [Gestão de Imagem](https://github.com/Wanderson304/Windows-10/wiki/
 [Doc Windows Configuration Designer](https://learn.microsoft.com/en-us/windows/configuration/wcd/wcd) - [[Muito importante]] <br>
 [Doc Windows Configuration Designer Tutorial](https://learn.microsoft.com/en-us/windows/configuration/provisioning-packages/provisioning-install-icd) <br>
 
+[Implantação de Windows 10 do ZERO com MDT (Microsoft Deployment Toolkit)](https://www.youtube.com/watch?v=Q8xbEMMwGJA) <br>
+[Curso MDT Microsoft Deployment Toolkit Instalação do MDT e Windows ADK](https://www.youtube.com/watch?v=yBYtzhwj_f4) <br>
 [Windows ICD - Configuração e personalização de imagem do Windows 10](https://www.youtube.com/watch?v=2Vo_cFOhE3Q) <br>
 [Windows Configuration Designer: Downloading and installing](https://www.youtube.com/watch?v=cSa12YaNMbU&list=PLVncjTDMNQ4SAh9zjdreUBYSzSf7L5IX2) <br>
 [Criando instalando imagem personalizada do Windows 10 com WDS](https://www.youtube.com/watch?v=mendErg2rs0) <br>
