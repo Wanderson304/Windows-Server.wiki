@@ -19,9 +19,3 @@ Associado a [DFS](https://github.com/Wanderson304/Windows-Server/wiki/Windows-DF
 [File explorer do Windows fica lento e congela o que fazer?](https://www.linkedin.com/posts/francisco-di%C3%AAgo-71493680_troubleshooting-windows-supportanalyst-activity-7333133633580433408-CaVq?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) <br>
 [Windows Server 2012 - File Server Resource Manager (Quotas, File Screens, Relatórios)](https://www.youtube.com/watch?v=D6v0BBm3aCA&t=748s) <br>
 [Desenhando e Implementando File Server Para Empresas Que Possuem Filias](https://www.youtube.com/watch?v=xNiatRYkaOs) <br>
-
-
-
-
-
-
