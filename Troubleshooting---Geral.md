@@ -18,4 +18,5 @@
 
 Erro relação de confiança
 Solução: basta restar a conta do computador com problemas: <br>
-![image](https://github.com/user-attachments/assets/bbb314f3-a2dd-4ca3-8382-d6781c771680)
+![image](https://github.com/user-attachments/assets/58cdf242-42b8-4fdc-b901-268c63434bb2)
+
