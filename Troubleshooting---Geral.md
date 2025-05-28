@@ -16,3 +16,6 @@
 [PowerShell Tutorials Event Viewer #2 : Get-WinEvent (Filter by XML and XPATH)](https://www.youtube.com/watch?v=TJNoAq7of2s) <br>
 [PowerShell Tutorials Event Viewer #3 : Get-WinEvent (Filter by Hashtable)](https://www.youtube.com/watch?v=hIMcQqqtxq4) <br>
 
+Erro relação de confiança
+Solução: basta restar a conta do computador com problemas: <br>
+![image](https://github.com/user-attachments/assets/bbb314f3-a2dd-4ca3-8382-d6781c771680)
