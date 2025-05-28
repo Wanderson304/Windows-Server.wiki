@@ -16,7 +16,9 @@
 [PowerShell Tutorials Event Viewer #2 : Get-WinEvent (Filter by XML and XPATH)](https://www.youtube.com/watch?v=TJNoAq7of2s) <br>
 [PowerShell Tutorials Event Viewer #3 : Get-WinEvent (Filter by Hashtable)](https://www.youtube.com/watch?v=hIMcQqqtxq4) <br>
 
-Erro relação de confiança
+[[Erro:]] relação de confiança <br>
 Solução: basta restar a conta do computador com problemas: <br>
 ![image](https://github.com/user-attachments/assets/58cdf242-42b8-4fdc-b901-268c63434bb2)
+
+[[Erro:]] [Server FIX: To sign in remotely, you need the right to sign in through Remote Desktop Services](https://blogas.prasom.lt/how-to-fix-to-sign-in-remotely-you-need-the-right-to-sign-in-through-remote-desktop-services/) <br> 
 
