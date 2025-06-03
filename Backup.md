@@ -25,7 +25,10 @@
 [Windows Server Backup e efetuando um backup](https://www.youtube.com/watch?v=DAb0F5Spt9c) <br>
 [Servidores Windows no Veeam Backup Replication](https://www.youtube.com/watch?v=gS__-kZhogs&list=PLWRfbWXGc7gRM6bgftpWxRt4tr2Wp4IaM&index=3) <br>
 
-Volte para formação [Gestão de Backup](https://github.com/Wanderson304/GSI-Gestao-de-Backup/wiki/1.0-Treinamentos) <br>
+**Restauração**
+
+[????]() <br>
+[????]() <br>
 
 **Outros**
 
