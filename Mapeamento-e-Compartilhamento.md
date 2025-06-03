@@ -4,6 +4,7 @@
 **Compartilhamento de Pastas**
 
 0 - [Configurando Pasta Base no Windows Server 2008 R2](https://risaltte.wordpress.com/2017/11/21/configurando-pasta-base-no-windows-server-2008-r2/) <br>
+0 - [Série Mapeamento e compartilhamento](https://www.youtube.com/watch?v=MlaUnrzC9gs&list=PLWJVgHJ6b_aGPfWk200Ua-FwM6sykMycW) <br>
 1 - [COMO COMPARTILHAR ARQUIVOS EM UMA REDE LOCAL NO WINDOWS 10](https://www.youtube.com/watch?v=h7Kkw3ZYhvc) <br>
 2 - [Curso Windows Server 2012 R2 - Como compartilhar pasta na rede com Windows Server 2012 R2](https://www.youtube.com/watch?v=kXx7yEoJgzk)<br>
 3 - [Compartilhamento e Permissões de Acesso a Arquivos e Pastas no Windows Server 2012](https://www.youtube.com/watch?v=6mMct0HRe54) <br>
