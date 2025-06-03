@@ -13,8 +13,8 @@ Associado a [Remote Ap](https://github.com/Wanderson304/Windows-Server/wiki/Remo
 [Remote Desktop Services 2012 R2](https://www.udemy.com/course/serie-rds-2012-r2/) <br>
 [Serie Remote Desktop Services 2012 R2](https://www.udemy.com/course/serie-rds-2012-r2/) <br>
 [Como Implementar e Gerenciar o Remote Desktop Services (RDS) no Windows Server 2019](https://diogomolina.com.br/imersao-remote-desktop-services-rds/?fbclid=IwAR1IcnAgAqQ3JeYW625bAUQLDZX8TzRsxYUYxnTF66fidYXFWF9UKtk2IpI) <br>
-
-[Vinculado a Remote-App](https://github.com/Wanderson304/Windows-Server/wiki/Remote-App) <br>
+[Configurando o RemoteApp no Windows Server](https://masterdaweb.com/blog/configurando-o-remoteapp-no-windows-server/) <br>
+[IMPLANTAÇÃO DO REMOTEAPP NO WINDOWS SERVER](https://www.youtube.com/watch?v=YUzW1EAs7FI) <br>
 
 **Outros**
 
