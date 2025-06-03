@@ -16,6 +16,7 @@
 
 **Erros conhecidos**
 
+[Procmon](https://learn.microsoft.com/pt-br/sysinternals/downloads/procmon) - Tool para ajuda com erro de conexão de RDP <br>
 [Autoridade de segurança local não pode ser contatada](https://www.petenetlive.com/KB/Article/0000826) <br>
 
 
