@@ -7,9 +7,11 @@
 [Recuperação de floresta do AD-fazendo backup de um servidor completo](https://docs.microsoft.com/pt-br/windows-server/identity/ad-ds/manage/ad-forest-recovery-backing-up-a-full-server) <br>
 [Referência de comando do Windows Server Backup](https://docs.microsoft.com/pt-br/previous-versions/windows/server/cc770340(v=ws.10)?redirectedfrom=MSDN) <br>
 [Executar recuperação inicial do AD](https://docs.microsoft.com/pt-br/windows-server/identity/ad-ds/manage/ad-forest-recovery-perform-initial-recovery) <br>
-[GERENCIANDO O BACKUP E RESTORE DO AD](https://www.youtube.com/watch?v=s85YFO_LZts&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=11) <br>
 
 **Treinamentos**
+
+[GERENCIANDO O BACKUP E RESTORE DO AD](https://www.youtube.com/watch?v=s85YFO_LZts&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=11) <br>
+[Windows Server 2016 - 17.1 - Backup do Windows Server - Configuração](https://www.youtube.com/watch?v=EHj8xLbtDvg) <br>
 
 [Backup Windows Server](https://www.youtube.com/watch?v=hwXZ7TtV1tU) - OK<br>
 [Backup e Recuperação de Arquivos e Pastas no Windows Server 2012](https://www.youtube.com/watch?v=RHBLVhgH-5g) - OK<br>
