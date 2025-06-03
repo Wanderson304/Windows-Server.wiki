@@ -24,6 +24,11 @@
 [Segundo Servidor AD Redundante](https://www.youtube.com/watch?v=iGdn3Zcao-Y&list=PLFajyb7NamFBVdBkYsdaaEMYqjLFxR70x&index=6) - [[TOP]] <br>
 [Como forçar a replicação entre Controladores de Domínio usando Linha de Comando](https://www.linkedin.com/pulse/como-for%C3%A7ar-replica%C3%A7%C3%A3o-entre-controladores-de-dom%C3%ADnio-ag%C3%A1pto-asctf/?trackingId=wz3bzO%2ByL6qNE4gOT4PIvQ%3D%3D) - [[TOP]]<br>
 
+**Balanceamento de carga**
+
+[????]() <br>
+[????]() <br>
+
 _**Comandos**_
 
 Verificar quais servidores estão usando a função de replicação
