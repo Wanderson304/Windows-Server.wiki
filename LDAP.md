@@ -8,6 +8,7 @@ Associado a [Windows-ADFS](https://github.com/Wanderson304/Windows-Server/wiki/W
 [LDAPS PARTE 3 - CONFIGURAÇÃO NO FORTIGATE - TROCANDO SENHA VIA VPN SSL COM LDAPS!](https://www.youtube.com/watch?v=PjmQZhzNhG8&list=PLkEWllBrbuspUK43JhMRUt_0bEYgBk0HP&index=10) <br>
 
 [Fortigate e LDAPS: Garantindo a Segurança na Integração com Windows AD](https://www.youtube.com/watch?v=oxyhHt6tDoc) <br>
+[Fortigate Integração com AD, FSSO Collector Agent](https://www.youtube.com/watch?v=KFQi2g5uif4&t=308s) <br>
 [GLPI 10.0.12 integrado con Active Directory](https://www.youtube.com/watch?v=gw1yT_DGNLk) <br>
 [Automatizando Usuários no GLPI com Active Directory](https://www.youtube.com/watch?v=fQdcWC2SlAU) <br>
 
