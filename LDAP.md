@@ -1,5 +1,7 @@
 **LDAP**
 
+Associado a [Windows-ADFS](https://github.com/Wanderson304/Windows-Server/wiki/Windows-ADFS) <br>
+
 [LDAP e LDAPS no Windows, o que preciso saber?](https://www.linkedin.com/pulse/ldap-e-ldaps-windows-o-que-preciso-saber-leandro-antunes/?originalSubdomain=pt) <br>
 [LDAPS PARTE 1 - DEMONSTRANDO VULNERABILIDADE LDAP NÃO SEGURO!](https://www.youtube.com/watch?v=ifWw5q2YFmQ) <br>
 [LDAPS PARTE 2 - CONFIGURANDO WINDOWS SERVER COMO CA AUTHORITY - ADCS](https://www.youtube.com/watch?v=FzGj0QMuXrw) <br>
