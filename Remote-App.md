@@ -4,6 +4,8 @@
 [Doc Área de Trabalho Virtual ](https://docs.microsoft.com/pt-br/azure/virtual-desktop/overview) <br>
 [Doc Crie e implante sua implantação de Serviços de Área de Trabalho Remota](https://learn.microsoft.com/pt-br/windows-server/remote/remote-desktop-services/rds-build-and-deploy) <br>
 
+Associado a [RDS](https://github.com/Wanderson304/Windows-Server/wiki/RDS) <br>
+
 **Treinamentos**
 
  [Crie e implante sua implantação de Serviços de Área de Trabalho Remota]() <br>
