@@ -1,5 +1,6 @@
 **Implantação**
 
+[Doc Planejamento e Design do AD DS](https://learn.microsoft.com/pt-br/windows-server/identity/ad-ds/plan/ad-ds-design-and-planning) <br>
 [Doc implantação - I](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/deployment/deployment-overview) <br>
 [Doc implantação - II](https://learn.microsoft.com/pt-br/training/paths/windows-server-deployment-configuration-administration/) <br>
 
