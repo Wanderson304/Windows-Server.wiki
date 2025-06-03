@@ -13,6 +13,7 @@
 [GERENCIANDO O BACKUP E RESTORE DO AD](https://www.youtube.com/watch?v=s85YFO_LZts&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=11) <br>
 [Windows Server 2016 - 17.1 - Backup do Windows Server - Configuração](https://www.youtube.com/watch?v=EHj8xLbtDvg) <br>
 
+[Backup e Restauração de um servidor com Windows Server 2012 R2 Essentials](https://www.youtube.com/watch?v=xYqcN6M4Sfg) <br>
 [Backup Windows Server](https://www.youtube.com/watch?v=hwXZ7TtV1tU) - OK<br>
 [Backup e Recuperação de Arquivos e Pastas no Windows Server 2012](https://www.youtube.com/watch?v=RHBLVhgH-5g) - OK<br>
 [Windows Server 2012 - Backup e Restore com o Windows Server Backup](https://www.youtube.com/watch?v=LQiH12y6Cjc) - OK <br>
@@ -21,6 +22,7 @@
 [COMO FAZER O BACKUP DO DHCP](https://www.youtube.com/watch?v=sRWkg8IBPUc&list=PLd-HJYbpfQkGUYkzLQmsuYjH9v980UCLc&index=25) <br>
 [Backup Restore do Windows Server e Backup Restore do Active Directory](https://juliobattisti.com.br/loja/sdetalhecurso.asp?CodigoLivro=CONL000483&fbclid=IwAR3yCYsLCM1MNikVlETpJWMZVs5rECprympewYWV6dXMg3Tk2Ka3dewDBwg) <br>
 [BACKUP MODERNO COM AZURE - PROTEJA, AUTOMATIZE E SUBA O NÍVEL DA SUA EMPRESA](https://pay.kiwify.com.br/nRaJaDe?mcp_token=eyJwaWQiOjUwMTc5MDM2NzAxODg3OSwic2lkIjoxNjkzODY2MTU1LCJheCI6IjljMzA5Nzk2MDA3YTllYzE4OTY3NjFjNWE4N2M1ZWQ4IiwidHMiOjE3NDYyMzcxMTEsImV4cCI6MTc0ODY1NjMxMX0.dOzXZptVmAp9m2_3acP-m5fnPt1TpgKjw6R3y0DcDJU) <br>
+[Windows Server Backup e efetuando um backup](https://www.youtube.com/watch?v=DAb0F5Spt9c) <br>
 
 Volte para formação [Gestão de Backup](https://github.com/Wanderson304/GSI-Gestao-de-Backup/wiki/1.0-Treinamentos) <br>
 
