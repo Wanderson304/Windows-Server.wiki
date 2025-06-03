@@ -31,6 +31,11 @@
 [Windows Server 2012 - Balanceamento e Alta Disponibilidade de Site usando Network Load Balance (NLB)](https://www.youtube.com/watch?v=muRes4s0VOY) <br>
 [09. Implementing Network Load Balancing in Windows Server 2016 (Step by Step guide)](https://www.youtube.com/watch?v=1qBBWeLMm-8) <br>
 
+**Serviços e Sites**
+
+[CONFIGURANDO OS SITES E A REPLICAÇÃO DO ACTIVE DIRECTORY](https://www.youtube.com/watch?v=9Sjpg6Lz0bA) <br>
+[Criar Nova Sub-Rede (Subnets) - Serviços e Sites do Active Directory -WINDOWS SERVER 2022](https://www.youtube.com/watch?v=hdFRPBvPdUY) <br>
+
 _**Comandos**_
 
 Verificar quais servidores estão usando a função de replicação
