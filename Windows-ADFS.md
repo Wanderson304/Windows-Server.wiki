@@ -9,9 +9,9 @@
 [ADFS management (Federation Services)](https://www.youtube.com/watch?v=TM4y938mWdA) <br>
 [ADFS 2016](https://www.youtube.com/watch?v=TlzH0wnPD2I) <br>
 
+Associado a [LDAP](ttps://github.com/Wanderson304/Windows-Server/wiki/LDAP) <br>
 Associado a [AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
 Associado a [GSI Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/Forma%C3%A7%C3%A3o) <br>
-
 
 **Outros**
 
