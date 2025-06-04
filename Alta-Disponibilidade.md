@@ -36,6 +36,7 @@
 
 [CONFIGURANDO OS SITES E A REPLICAÇÃO DO ACTIVE DIRECTORY](https://www.youtube.com/watch?v=9Sjpg6Lz0bA) <br>
 [Criar Nova Sub-Rede (Subnets) - Serviços e Sites do Active Directory -WINDOWS SERVER 2022](https://www.youtube.com/watch?v=hdFRPBvPdUY) <br>
+[Tudo sobre Microsoft RDS](https://www.youtube.com/playlist?list=PLOGTZxxmWGy6VGFcBr7DQhoPUL_LNGVIX) <br>
 
 _**Comandos**_
 
