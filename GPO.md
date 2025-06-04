@@ -19,6 +19,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 1 - [Tudo Sobre GPOs no Windows Server 2008 e 2012](https://www.youtube.com/watch?v=UoxGuk5BDs0) <br>
 2 - [GPO para Windows Server 2016 - MCSA + 02 Cursos Brindes](https://www.udemy.com/course/gpo-para-windows-server-2016-mcsa/) <br>
 3 - [Políticas de Grupo que Todo SysAdmin deveria conhecer](https://www.youtube.com/watch?v=3NQxoDOjeoQ&list=PLFajyb7NamFBEpnYStUccQRNH869KngB3&index=1) <br>
+4 - [Tudo sobre Microsoft Objeto ](https://www.youtube.com/watch?v=BlZ7Dx52KE0&list=PLOGTZxxmWGy4spBwXBMyw2-ZqyHBf5zio) <br>
 
 **Backup e Restor**
 
