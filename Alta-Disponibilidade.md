@@ -39,6 +39,12 @@
 
 _**Comandos**_
 
+Exibir ajuda sobre o comando repadmin
+- repadmin /?
+
+Exibir estatísticas da replicação
+-  repadmin /replsummary
+
 Verificar saúde e histórico da replicação
 - repadm /showrepl
 
