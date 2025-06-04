@@ -6,6 +6,7 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 [Doc GPO](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)) <br>
 [Doc Politicas de grupos](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/group-policy/group-policy-overview)
 [Coleção de GPO Prontas](https://techexpert.tips/pt-br/windows-pt-br/gpo-desconecte-a-sessao-de-desktop-remota-apos-a-inatividade/) - [[TOP]]<br>
+[Doc Fazer backup, restaurar, migrar e copiar Objetos de Política de Grupo](https://learn.microsoft.com/pt-br/windows-server/identity/ad-ds/manage/group-policy/group-policy-backup-restore) <br>
 
 **Treinamentos**
 
@@ -19,8 +20,12 @@ operacionais Microsoft Windows NT. É um conjunto de regras que controlam o ambi
 2 - [GPO para Windows Server 2016 - MCSA + 02 Cursos Brindes](https://www.udemy.com/course/gpo-para-windows-server-2016-mcsa/) <br>
 3 - [Políticas de Grupo que Todo SysAdmin deveria conhecer](https://www.youtube.com/watch?v=3NQxoDOjeoQ&list=PLFajyb7NamFBEpnYStUccQRNH869KngB3&index=1) <br>
 
-[Retornar a formação Básica](https://github.com/Wanderson304/Windows-Server/wiki/1.0-Forma%C3%A7%C3%A3o-B%C3%A1sica) <br>
+**Backup e Restor**
 
+[GPO Backup e Restauração](https://www.youtube.com/watch?v=gZaluQ6g1iA) <br>
+[Backup And Restore Group Policy Using Powershell Windows Server 201](https://www.youtube.com/watch?v=Pxx_yWKBH9U) <br>
+
+[Retornar a formação Básica](https://github.com/Wanderson304/Windows-Server/wiki/1.0-Forma%C3%A7%C3%A3o-B%C3%A1sica) <br>
 
 **Livros**<br>
 
