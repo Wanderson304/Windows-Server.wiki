@@ -45,7 +45,7 @@ Exibir ajuda sobre o comando repadmin
 Exibir estatísticas da replicação
 -  repadmin /replsummary
 
-Verificar saúde e histórico da replicação
+Verificar saúde e histórico de replicação
 - repadm /showrepl
 
 Verificar quais servidores estão usando a função de replicação
