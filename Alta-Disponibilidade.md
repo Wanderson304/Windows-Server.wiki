@@ -39,6 +39,9 @@
 
 _**Comandos**_
 
+Verificar saúde e histórico da replicação
+- repadm /showrepl
+
 Verificar quais servidores estão usando a função de replicação
 - No cmd: netdown query dc 
 
