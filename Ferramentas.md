@@ -10,5 +10,6 @@
 [Active-Directory-Exploitation-Cheat-Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) <br>
 [Procmon](https://learn.microsoft.com/pt-br/sysinternals/downloads/procmon) - Tool para ajuda com erro de conexão de RDP <br>
 [TCPView v4.19](https://learn.microsoft.com/pt-br/sysinternals/downloads/tcpview) Tool para ajuda com erro de conexão de RDP <br>
+[NTDSUTIL ](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/active-directory/use-ntdsutil-manage-ad-files) - Gerenciar mestres de operações vi CMD - [[TOP]] <br>
 
 
