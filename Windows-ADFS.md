@@ -3,15 +3,15 @@
 [Doc ADFS](https://docs.microsoft.com/pt-br/windows-server/identity/active-directory-federation-services) - [Parei AQUI](https://docs.microsoft.com/pt-br/windows-server/identity/ad-fs/ad-fs-deployment)<br>
 [Doc Implatação](https://docs.microsoft.com/pt-br/windows-server/identity/ad-fs/deployment/windows-server-2012-r2-ad-fs-deployment-guide) <br>
 
+Associado a [LDAP](https://github.com/Wanderson304/Windows-Server/wiki/LDAP) <br>
+Associado a [AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
+Associado a [GSI Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/Forma%C3%A7%C3%A3o) <br>
+
 **Formação**
 
 [ADFS Windows Server 2016](https://www.youtube.com/watch?v=edC0nVv7E3c) <br>
 [ADFS management (Federation Services)](https://www.youtube.com/watch?v=TM4y938mWdA) <br>
 [ADFS 2016](https://www.youtube.com/watch?v=TlzH0wnPD2I) <br>
-
-Associado a [LDAP](https://github.com/Wanderson304/Windows-Server/wiki/LDAP) <br>
-Associado a [AZURE ACTIVE DIRECTORY](https://github.com/Wanderson304/Azure-Geral/wiki/9.1-AZURE-ACTIVE-DIRECTORY) <br>
-Associado a [GSI Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/Forma%C3%A7%C3%A3o) <br>
 
 **Outros**
 
