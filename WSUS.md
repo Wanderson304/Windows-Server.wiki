@@ -1,6 +1,8 @@
 
 **WSUS Ferramenta para gerenciar atualização do Windows**
 
+Associado a [Windows Update](https://github.com/Wanderson304/Windows-Server/wiki/Windows-Update) <br>
+
 **Treinamentos**
 
 1 - [Wsus no Windows Server 2012 R2/2016](https://itflix.eadplataforma.com/course/index/3/3#_) <br>
