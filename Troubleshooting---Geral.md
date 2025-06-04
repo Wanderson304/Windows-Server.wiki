@@ -1,7 +1,7 @@
 **Troubleshooting - Geral**
 
+[Doc Principais soluções de suporte para o Windows Server 2016](https://learn.microsoft.com/pt-br/windows-server/troubleshoot/windows-server-support-solutions-old#solutions-for-volume-activation) - [[TOP]] <br>
 [Trabalhando com log de evento Windows Server](https://www.juliobattisti.com.br/artigos/w3kcc/capitulo13/03.asp) <br>
-
 
 **Log de Eventos**
 
