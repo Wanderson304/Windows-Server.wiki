@@ -22,3 +22,4 @@ Solução: basta restar a conta do computador com problemas: <br>
 
 [[Erro:]] [Server FIX: To sign in remotely, you need the right to sign in through Remote Desktop Services](https://blogas.prasom.lt/how-to-fix-to-sign-in-remotely-you-need-the-right-to-sign-in-through-remote-desktop-services/) <br> 
 
+
