@@ -41,6 +41,7 @@
 _**Comandos**_
 
 [Comando repadmin - Parte 1](https://www.manageengine.com/br/active-directory-audit/kb/how-to/how-to-check-if-domain-controllers-are-in-sync-with-each-other.html#:~:text=Executar%20o%20comando%20repadmin%20%2Fshowrepl,visualizar%20o%20status%20da%20replica%C3%A7%C3%A3o.) <br>
+[Comando repadmin - Parte 2](https://activedirectorypro.com/repadmin-how-to-check-active-directory-replication/) <br>
 
 Exibir ajuda sobre o comando repadmin
 - repadmin /?
