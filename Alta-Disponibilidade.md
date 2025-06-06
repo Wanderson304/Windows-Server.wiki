@@ -1,13 +1,15 @@
 **Alta Disponibilidade**
 
 [Doc replicação do Active Directory](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/active-directory/troubleshoot-adreplication-guidance) <br>
+[Doc Erros comuns de replicação](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/active-directory/replication-error-1722-rpc-server-unavailable) <br>
 
 [Cluster’s e cenários de alta disponibilidade](https://www.youtube.com/watch?v=V4_4zEwVdg4) <br>
 [Como verificar se os controladores de domínio estão sincronizados entre si?](https://www.manageengine.com/br/active-directory-audit/kb/how-to/how-to-check-if-domain-controllers-are-in-sync-with-each-other.html) - [[TOP]]<br>
 [Forçar Sincronização do Microsoft AD Com Todos os Sites Remotos](https://infraeti.wordpress.com/2011/05/18/forcar-sincronizacao-do-microsoft-ad-com-todos-os-sites-remotos/) <br>
 [Treinamento Avanaçado de replicação e alta disponibilidade](https://app.nutror.com/curso/785ac28b39cd34405c57c97a5bd0996952c8023f/aula/7612967) - [[OK]] <br>
+[Webinar - Clusters e alta disponibilidade](https://www.youtube.com/watch?v=XEiCnqGXi1I) <br>
 [Treinamento Especialista em Alta Disponibilidade Windows Server](https://loja.diogomolina.com.br/loja/produto/treinamento-especialista-em-alta-disponibilidade-windows-server/) - [[Verificar se já tem o curso na hotmart]] <br>
-[[RROS]] [Erros comuns de replicação](https://learn.microsoft.com/pt-br/troubleshoot/windows-server/active-directory/replication-error-1722-rpc-server-unavailable) <br>
+
 
 **Replicação**
 
