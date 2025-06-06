@@ -2,7 +2,6 @@
 
 [Doc - Gerenciamento de identidades e acessos](https://docs.microsoft.com/pt-br/windows/security/identity-protection/) <br>
 
-
 **Dispositivos de Acesso**
 
 [Introdução aos cartões inteligentes virtuais: guia passo a passo](https://docs.microsoft.com/pt-br/windows/security/identity-protection/virtual-smart-cards/virtual-smart-card-get-started) <br>
@@ -21,4 +20,4 @@
 [Doc Visão geral da autenticação Kerberos no Windows Server](https://learn.microsoft.com/pt-br/windows-server/security/kerberos/kerberos-authentication-overview) <br>
 
 [Segurança da Informação - protocolo Kerberos](https://www.youtube.com/watch?v=F-vJYUIzt6U) <br>
-[]() <br>
+[Autenticação Aula 05 Kerberos](https://www.youtube.com/watch?v=2h-S20MflHg) <br>
