@@ -16,4 +16,9 @@
 [Recuperar senha de ADM do Windows Server 2012](https://www.youtube.com/watch?v=Hp2rJRdNfg8) <br>
 [Recuperando a senha do Administrador no Windows Server - 2](https://andrepenha.com.br/wp/recuperando-a-senha-do-administrador-no-windows-server/) <br>
 
+**Autenticação**
 
+[Doc Visão geral da autenticação Kerberos no Windows Server](https://learn.microsoft.com/pt-br/windows-server/security/kerberos/kerberos-authentication-overview) <br>
+
+[Segurança da Informação - protocolo Kerberos](https://www.youtube.com/watch?v=F-vJYUIzt6U) <br>
+[]() <br>
