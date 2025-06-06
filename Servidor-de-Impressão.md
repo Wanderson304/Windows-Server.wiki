@@ -9,6 +9,8 @@
 [Prioridade de Impressão](https://www.youtube.com/watch?v=lvWjbMIZWYg) <br>
 [Pool de impressão](https://www.youtube.com/watch?v=lvWjbMIZWYg) <br>
 
+============================================================================== <br>
+
 **Gestão de Impressão**
 
 **Treinamentos**
