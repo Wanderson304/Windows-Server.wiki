@@ -44,9 +44,9 @@
 
 _**Comandos**_
 
+[Active Directory replication troubleshooting guidance](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/troubleshoot-adreplication-guidance) - [[TOP]] <br>
 [Comando repadmin - Parte 1](https://www.manageengine.com/br/active-directory-audit/kb/how-to/how-to-check-if-domain-controllers-are-in-sync-with-each-other.html#:~:text=Executar%20o%20comando%20repadmin%20%2Fshowrepl,visualizar%20o%20status%20da%20replica%C3%A7%C3%A3o.) <br>
 [Comando repadmin - Parte 2](https://activedirectorypro.com/repadmin-how-to-check-active-directory-replication/) <br>
-[COmando repadmin - Parte 3](Como verificar a replicação do Active Directory) <br>
 [DCDIAG](https://www.google.com/search?q=comando+dcdiag+windows+server&rlz=1C1CHZN_enBR1154BR1154&oq=comando+dcdiag+win&gs_lcrp=EgZjaHJvbWUqBwgCECEYoAEyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRifBTIHCAQQIRifBTIHCAUQIRifBdIBCDYzNDdqMWo3qAIAsAIA&sourceid=chrome&ie=UTF-8) - [[TOP]] - Trobleshootin de conexão <br>
 
 Exibir ajuda sobre o comando repadmin
