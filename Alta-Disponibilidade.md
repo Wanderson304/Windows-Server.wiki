@@ -63,7 +63,7 @@ Verificar quais servidores estão usando a função de replicação
 
 Forçar a replicação de ou DC para o outro
 - [[Obs:]] use após troca de vm ou problemas de redes, pós manutenção
-- Sintax: repadmin /replicate <dest DC> <src DC> <replicated NC>
+- Sintax: repadmin /replicate <dest DC> <src DC> <replicated NC> <br>
 - Exemplo 1: repadmin /replicate dc1.example.com dc2.example.com CN=Schema,CN=Configuration,DC=example,DC=com
 - Exemplo 2: repadmin /replicate srv-dc1 srv-dc-02 CN=Schema,CN=Configuration,DC=dominio,DC=com
 
