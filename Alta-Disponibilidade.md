@@ -35,6 +35,7 @@
 
 [Windows Server 2012 - Balanceamento e Alta Disponibilidade de Site usando Network Load Balance (NLB)](https://www.youtube.com/watch?v=muRes4s0VOY) <br>
 [09. Implementing Network Load Balancing in Windows Server 2016 (Step by Step guide)](https://www.youtube.com/watch?v=1qBBWeLMm-8) <br>
+[Transferir funções FSMO](https://app.nutror.com/curso/785ac28b39cd34405c57c97a5bd0996952c8023f/aula/7685797) - [[TOP]] - Em 01:00:00 <br>
 
 **Serviços e Sites**
 
