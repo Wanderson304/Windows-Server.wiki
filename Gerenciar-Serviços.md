@@ -1,6 +1,7 @@
 Gerenciar Serviços
 
 [Doc serviços do Windows 10](https://learn.microsoft.com/pt-br/windows/application-management/per-user-services-in-windows) <br>
+[Doc Como instalar e desinstalar serviços Windows](https://learn.microsoft.com/pt-br/dotnet/framework/windows-services/how-to-install-and-uninstall-services) <br>
 
 **Outros**
 
