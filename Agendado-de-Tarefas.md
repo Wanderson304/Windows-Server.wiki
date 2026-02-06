@@ -1,5 +1,9 @@
 **Agendado de Tarefas**
 
+[Agendar tarefa Básica](https://www.youtube.com/watch?v=WWWoFsaLjK8) <br>
+[Usando o Agendador de Tarefas do Windows](https://www.profissionaisti.com.br/2016/08/usando-o-agendador-de-tarefas-do-windows/) <br>
+[Como habilitar, visualizar e limpar o histórico do Agendador de tarefas no Windows 11](https://br.atsit.in/archives/146710) <br>
+
 [Como agendar uma tarefa no Windows](https://www.softdownload.com.br/como-automatizar-execucao-de-programas.html) <br>
 [Agendando tarefas no Windows Server 2012](https://atendimento.redehost.com.br/hc/pt-br/articles/210816987-Agendando-tarefas-no-Windows-Server-2012) <br>
 [Windows Server 2012 - Agendando e executando o backup do SystemState](https://www.youtube.com/watch?v=XwCf-r6CXVg) <br>
