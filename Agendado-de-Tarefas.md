@@ -6,6 +6,7 @@
 [CRIANDO UM AGENDAMENTO DE TAREFAS - WINDOWS SERVER 2016](https://billing.adentrocloud.com.br/index.php?rp=/knowledgebase/298/Criando-um-Agendamento-de-Tarefas---Windows-Server-2016.html) <br>
 [Agendando o desligamento remoto automático das estações de trabalho de um domínio](https://www.linkedin.com/feed/) <br>
 [How to Schedule PowerShell Script using Task Scheduler](https://o365reports.com/2019/12/23/export-office-365-users-logon-history-report/) <br>
+[how to run powershell script through task scheduler](https://www.youtube.com/watch?v=yqhk2cNdf1U) - [[BASE]]
 
 **Erros**
 
