@@ -10,6 +10,7 @@ Gerenciar Serviços
 [CRIANDO SERVIÇO NO WINDOWS - RÁPIDO E PRÁTICO](https://www.youtube.com/watch?v=0D6bm9L_cL8) <br>
 [Como remover serviços no Windows](https://mastersiga.tomticket.com/kb/microsoft-windows/como-remover-servicos-no-windows) <br>
 [Controlling of Services via SC, PsService, MMC Remotely](https://www.action1.com/blog/how-to-remote-control-of-services-via-sc-psservice-mmc/) <br>
+[CMD Kill Process: How to Kill Process in Command Prompt](https://www.partitionwizard.com/partitionmanager/cmd-kill-process.html) <br>
 
 **Comandos**
 
