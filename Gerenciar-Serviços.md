@@ -27,6 +27,10 @@ sc create nome_do_servico binPath= "Caminho do executável" start=auto DisplayNa
 Adicionar uma descrição <br>
 sc description "nome_do_servico" "Descricao_do_servico"
 
+Corrigir erro 1053 <br>
+
+Aumentar o Timeout (Registro): Abra o regedit, navegue até HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control, crie um novo DWORD (32-bit) chamado  <br>ServicesPipeTimeout, defina-o como decimal e insira 60000 (milissegundos). <br>
+
 
 
 
